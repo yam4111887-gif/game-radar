@@ -1,271 +1,229 @@
 {
- "updated": "2026-11-28 05:10",
+ "updated": "2026-11-29 05:11",
  "source": "Steam appdetails API（台灣區・繁中）",
- "count": 12,
+ "count": 10,
  "specs": [
   {
-   "name": "懦弱",
-   "id": "4797630",
-   "url": "https://store.steampowered.com/app/4797630/",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 76.00",
-   "discount": 0,
-   "minimum": [
-    "需要 64 位元的處理器及作業系統"
-   ],
-   "recommended": [
-    "需要 64 位元的處理器及作業系統"
-   ]
-  },
-  {
-   "name": "暴怒",
-   "id": "4797620",
-   "url": "https://store.steampowered.com/app/4797620/",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 76.00",
-   "discount": 0,
-   "minimum": [
-    "需要 64 位元的處理器及作業系統"
-   ],
-   "recommended": [
-    "需要 64 位元的處理器及作業系統"
-   ]
-  },
-  {
-   "name": "欺騙",
-   "id": "4797610",
-   "url": "https://store.steampowered.com/app/4797610/",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 76.00",
-   "discount": 0,
-   "minimum": [
-    "需要 64 位元的處理器及作業系統"
-   ],
-   "recommended": [
-    "需要 64 位元的處理器及作業系統"
-   ]
-  },
-  {
-   "name": "如果你曾記得我",
-   "id": "5606640",
-   "url": "https://store.steampowered.com/app/5606640/",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 76.00",
-   "discount": 0,
-   "minimum": [
-    "需要 64 位元的處理器及作業系統",
-    "作業系統: Windows 10 or higher (64-bit)",
-    "處理器: Intel Core i5 10th Generation",
-    "記憶體: 4 GB 記憶體",
-    "顯示卡: NVIDIA GeForce GTX 1050",
-    "DirectX: 版本：11",
-    "儲存空間: 4 GB 可用空間",
-    "備註: 1280x720"
-   ],
-   "recommended": [
-    "需要 64 位元的處理器及作業系統",
-    "作業系統: Windows 10 / 11 (64-bit)",
-    "處理器: Intel Core i5 12th Generation",
-    "記憶體: 8 GB 記憶體",
-    "顯示卡: NVIDIA GeForce GTX 1060 6GB / AMD Radeon RX 580",
-    "DirectX: 版本：12",
-    "儲存空間: 4 GB 可用空間",
-    "備註: 1920x1080"
-   ]
-  },
-  {
-   "name": "Love is Undead",
-   "id": "5122760",
-   "url": "https://store.steampowered.com/app/5122760/",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 126.00",
-   "discount": 20,
-   "minimum": [
-    "需要 64 位元的處理器及作業系統",
-    "作業系統: Windows 10 64-bit",
-    "處理器: Intel Core i5 or equivalent",
-    "記憶體: 2 GB 記憶體",
-    "顯示卡: DirectX 11 compatible GPU",
-    "DirectX: 版本：11",
-    "儲存空間: 300 MB 可用空間"
-   ],
-   "recommended": [
-    "需要 64 位元的處理器及作業系統"
-   ]
-  },
-  {
-   "name": "COSPECO: Greedy Bullets",
-   "id": "5052710",
-   "url": "https://store.steampowered.com/app/5052710/",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 73.00",
+   "name": "废土小饭馆",
+   "id": "5623170",
+   "url": "https://store.steampowered.com/app/5623170/",
+   "released": "2026 年 11 月 28 日",
+   "price": "NT$ 278.00",
    "discount": 15,
    "minimum": [
-    "作業系統: Windows 10",
-    "處理器: Intel Core i3",
-    "記憶體: 3 GB 記憶體",
-    "顯示卡: 獨立顯示卡或內建顯示晶片",
-    "DirectX: 版本：11",
-    "網路: 寬頻網際網路連線",
-    "儲存空間: 23 GB 可用空間",
-    "備註: 建議支援 10-bit 影片播放，否則畫面品質會降低。"
+    "需要 64 位元的處理器及作業系統"
    ],
    "recommended": [
-    "作業系統: Windows 10/Windows 11",
-    "處理器: Inter Core i5或AMD equivalent 或以上",
-    "記憶體: 16 GB 記憶體",
-    "顯示卡: 独立显卡",
-    "DirectX: 版本：11",
-    "儲存空間: 23 GB 可用空間",
-    "備註: 最好能支持10bit播放，不然会降低画面质量"
+    "需要 64 位元的處理器及作業系統"
    ]
   },
   {
-   "name": "抱歉，只有我一個男嘉賓",
-   "id": "5578650",
-   "url": "https://store.steampowered.com/app/5578650/",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 159.00",
-   "discount": 20,
+   "name": "Mobile Phone Seller",
+   "id": "5591200",
+   "url": "https://store.steampowered.com/app/5591200/",
+   "released": "2026 年 11 月 28 日",
+   "price": "NT$ 64.00",
+   "discount": 41,
    "minimum": [
-    "需要 64 位元的處理器及作業系統",
-    "作業系統: 64 位元 Windows 10（21H1 或更新版本）",
-    "處理器: 64 位元 4 核心處理器",
-    "記憶體: 8 GB 記憶體",
-    "顯示卡: 支援 DirectX 11 且具備 2 GB 記憶體的顯示卡",
-    "DirectX: 版本：11",
-    "網路: 寬頻網際網路連線",
-    "儲存空間: 5 GB 可用空間",
-    "備註: 需要持續的網路連線。你也可以直接透過 Twitch 或 Kick 實況聊天室遊玩，無需安裝任何程式。"
+    "作業系統: Windows 10 (64-bit)",
+    "處理器: Dual-core 2 GHz",
+    "記憶體: 4 GB 記憶體",
+    "顯示卡: Any GPU with DirectX 11 / OpenGL 3.3",
+    "儲存空間: 500 MB 可用空間"
    ],
    "recommended": [
-    "需要 64 位元的處理器及作業系統",
-    "作業系統: 64 位元 Windows 10 或 11",
-    "處理器: 64 位元 6 核心處理器",
+    "作業系統: Windows 10 or 11 (64-bit)",
+    "處理器: Quad-core 2.5 GHz",
     "記憶體: 8 GB 記憶體",
-    "顯示卡: 支援 DirectX 12 且具備 4 GB 記憶體的顯示卡",
-    "DirectX: 版本：12",
-    "網路: 寬頻網際網路連線",
-    "儲存空間: 5 GB 可用空間",
-    "備註: 需要持續的網路連線。"
+    "顯示卡: Integrated graphics from 2018 or newer",
+    "儲存空間: 500 MB 可用空間"
    ]
   },
   {
-   "name": "Lumanto",
-   "id": "4512860",
-   "url": "https://store.steampowered.com/app/4512860/",
-   "released": "2026 年 11 月 27 日",
-   "price": "",
+   "name": "Astral Forge: Desktop Alchemist - Crafting License",
+   "id": "5590210",
+   "url": "https://store.steampowered.com/app/5590210/",
+   "released": "2026 年 11 月 28 日",
+   "price": "NT$ 95.00",
    "discount": 0,
    "minimum": [
-    "作業系統: Windows 10, 11",
-    "處理器: Pentium 4 1.7 GHZ and above",
-    "記憶體: 1 GB 記憶體",
-    "顯示卡: 128 MB VRAM and above",
-    "DirectX: 版本：9.0c",
-    "儲存空間: 3 GB 可用空間",
-    "備註: 1920 x 1080 resolution and above"
+    "作業系統: Windows 10 64-bit",
+    "記憶體: 4 GB 記憶體",
+    "顯示卡: GPU with Vulkan 1.0 or Direct3D 12",
+    "網路: 寬頻網際網路連線",
+    "儲存空間: 300 MB 可用空間",
+    "備註: Runs in a transparent window above the taskbar."
    ],
    "recommended": [
-    "處理器: Intel Core 2 Duo and above",
-    "記憶體: 2 GB 記憶體",
-    "顯示卡: 256 MB VRAM and above"
+    "網路: 寬頻網際網路連線"
    ]
   },
   {
-   "name": "NEKO-NIN exHeart SPIN! 2",
-   "id": "5672240",
-   "url": "https://store.steampowered.com/app/5672240/",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 422.00",
+   "name": "Astral Forge: Desktop Alchemist",
+   "id": "5617400",
+   "url": "https://store.steampowered.com/app/5617400/",
+   "released": "2026 年 11 月 28 日",
+   "price": "NT$ 198.00",
    "discount": 10,
    "minimum": [
     "需要 64 位元的處理器及作業系統",
-    "作業系統: Windows 10 / 11 (64-bit)",
-    "處理器: Intel Core i3 or equivalent AMD processor",
-    "顯示卡: Intel HD Graphics 530 or equivalent, with WebGL 2.0 support",
-    "儲存空間: 1 GB 可用空間"
+    "作業系統: Windows 10 64-bit",
+    "處理器: Intel Core i5-8250U / AMD Ryzen 3 3200U",
+    "記憶體: 8 GB 記憶體",
+    "顯示卡: Intel UHD Graphics 620",
+    "DirectX: 版本：11",
+    "儲存空間: 2 GB 可用空間",
+    "備註: Keyboard and mouse required; partial controller support. Supports 16:9, 16:10 and 21:9 displays."
    ],
    "recommended": [
-    "需要 64 位元的處理器及作業系統"
+    "需要 64 位元的處理器及作業系統",
+    "作業系統: Windows 10/11 64-bit",
+    "處理器: Intel Core i5-10400 / AMD Ryzen 5 3600",
+    "記憶體: 8 GB 記憶體",
+    "顯示卡: GeForce GTX 1050 / Radeon RX 560 / Intel Iris Xe",
+    "DirectX: 版本：11",
+    "儲存空間: 2 GB 可用空間"
    ]
   },
   {
-   "name": "TILELIA",
-   "id": "5489800",
-   "url": "https://store.steampowered.com/app/5489800/",
-   "released": "2026 年 11 月 27 日",
-   "price": "",
+   "name": "請別叫它糞作啊主播大人：HAPPY NANARU",
+   "id": "5507600",
+   "url": "https://store.steampowered.com/app/5507600/",
+   "released": "2026 年 11 月 28 日",
+   "price": "NT$ 63.00",
+   "discount": 10,
+   "minimum": [
+    "需要 64 位元的處理器及作業系統",
+    "作業系統: Windows 10 64-bit",
+    "處理器: Dual-core x64",
+    "記憶體: 4 GB 記憶體",
+    "顯示卡: DirectX 12 or Vulkan capable GPU",
+    "儲存空間: 500 MB 可用空間",
+    "備註: OBS capture requires the OBS Spout2 plugin. Co-op requires Steam to be running."
+   ],
+   "recommended": [
+    "需要 64 位元的處理器及作業系統",
+    "作業系統: Windows 11 64-bit",
+    "處理器: Quad-core x64",
+    "記憶體: 8 GB 記憶體",
+    "顯示卡: Discrete GPU or recent integrated graphics",
+    "儲存空間: 1 GB 可用空間"
+   ]
+  },
+  {
+   "name": "NanaType",
+   "id": "5596460",
+   "url": "https://store.steampowered.com/app/5596460/",
+   "released": "2026 年 11 月 28 日",
+   "price": "NT$ 108.00",
    "discount": 0,
    "minimum": [
     "需要 64 位元的處理器及作業系統",
     "作業系統: Windows 10 64-bit",
     "處理器: Dual-core 2.0 GHz",
-    "記憶體: 4 GB 記憶體",
-    "顯示卡: DirectX 11 compatible integrated graphics",
-    "DirectX: 版本：11",
-    "儲存空間: 2 GB 可用空間"
-   ],
-   "recommended": [
-    "需要 64 位元的處理器及作業系統",
-    "作業系統: Windows 10 / 11 64-bit",
-    "處理器: Quad-core 3.0 GHz",
-    "記憶體: 8 GB 記憶體",
-    "顯示卡: DirectX 11 compatible GPU with 2 GB VRAM",
-    "DirectX: 版本：11",
-    "儲存空間: 2 GB 可用空間"
-   ]
-  },
-  {
-   "name": "死靈法師：亡者復甦",
-   "id": "5420610",
-   "url": "https://store.steampowered.com/app/5420610/",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 92.00",
-   "discount": 16,
-   "minimum": [
-    "需要 64 位元的處理器及作業系統",
-    "作業系統: 10 64-bit",
-    "處理器: Intel Core i5-8400 / AMD Ryzen 5 1500X",
-    "記憶體: 4 GB 記憶體",
-    "顯示卡: NVIDIA GeForce GTX 1060 3GB / AMD Radeon RX 570 4GB",
-    "儲存空間: 2 GB 可用空間",
-    "音效卡: DirectX compatible"
-   ],
-   "recommended": [
-    "需要 64 位元的處理器及作業系統",
-    "作業系統: 10 64-bit",
-    "處理器: Intel Core i5-8400 / AMD Ryzen 5 1500X",
-    "記憶體: 4 GB 記憶體",
-    "顯示卡: NVIDIA GeForce GTX 1060 3GB / AMD Radeon RX 570 4GB",
-    "儲存空間: 2 GB 可用空間",
-    "音效卡: DirectX compatible"
-   ]
-  },
-  {
-   "name": "Blackest Friday",
-   "id": "4836910",
-   "url": "https://store.steampowered.com/app/4836910/",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 88.00",
-   "discount": 31,
-   "minimum": [
-    "需要 64 位元的處理器及作業系統",
-    "作業系統: Windows 10",
-    "處理器: Intel Core i3-6100 / AMD Ryzen 3 1200",
     "記憶體: 4096 MB 記憶體",
-    "顯示卡: DirectX 11 compatible graphics",
-    "儲存空間: 400 MB 可用空間",
-    "音效卡: Any"
+    "顯示卡: Intel HD Graphics 620 or equivalent",
+    "DirectX: 版本：11",
+    "儲存空間: 600 MB 可用空間",
+    "備註: 經典畫面模式對硬體要求不高。可選的 3D 光照模式需要獨立顯示卡。線上合作需要寬頻網路連線。"
    ],
    "recommended": [
     "需要 64 位元的處理器及作業系統",
-    "作業系統: Windows 10 / 11",
-    "處理器: Intel Core i5-8400 / AMD Ryzen 5 2600",
+    "作業系統: Windows 10/11 64-bit",
+    "處理器: Quad-core 3.0 GHz",
     "記憶體: 8192 MB 記憶體",
-    "顯示卡: NVIDIA GTX 1050 Ti or equivalent",
-    "儲存空間: 500 MB 可用空間",
-    "音效卡: Any"
+    "顯示卡: NVIDIA GeForce GTX 1050 / AMD Radeon RX 560",
+    "DirectX: 版本：11",
+    "儲存空間: 600 MB 可用空間",
+    "備註: 經典畫面模式對硬體要求不高。可選的 3D 光照模式需要獨立顯示卡。線上合作需要寬頻網路連線。"
+   ]
+  },
+  {
+   "name": "The Old Circle: Ecos da Masmorra",
+   "id": "5587380",
+   "url": "https://store.steampowered.com/app/5587380/",
+   "released": "2026 年 11 月 28 日",
+   "price": "NT$ 97.00",
+   "discount": 10,
+   "minimum": [
+    "作業系統: Windows 10 64-bit",
+    "處理器: Intel Core i3-6100 / AMD FX-6300 or equivalent",
+    "記憶體: 4 GB 記憶體",
+    "顯示卡: OpenGL 3.3 compatible GPU, Intel HD Graphics 520 or better",
+    "儲存空間: 2 GB 可用空間",
+    "音效卡: Windows compatible audio device",
+    "備註: Requires a 64-bit processor and operating system. 1080p / 30 FPS target."
+   ],
+   "recommended": [
+    "作業系統: Windows 10/11 64-bit",
+    "處理器: Intel Core i5-8400 / AMD Ryzen 3 3200G or better",
+    "記憶體: 8 GB 記憶體",
+    "顯示卡: NVIDIA GeForce GTX 1050 / AMD Radeon RX 560 / Intel Iris Xe or better",
+    "儲存空間: 2 GB 可用空間",
+    "音效卡: Windows compatible audio device",
+    "備註: 1080p / 60 FPS recommended."
+   ]
+  },
+  {
+   "name": "Plucked",
+   "id": "5594590",
+   "url": "https://store.steampowered.com/app/5594590/",
+   "released": "2026 年 11 月 28 日",
+   "price": "NT$ 131.00",
+   "discount": 25,
+   "minimum": [
+    "作業系統: Windows 10 64-bit",
+    "處理器: Quad-core CPU (Intel Core i5-6500 / AMD Ryzen 5 1400 or better)",
+    "記憶體: 8 GB 記憶體",
+    "顯示卡: GPU with OpenGL 3.3 support and 2 GB VRAM (NVIDIA GeForce GTX 960 / AMD Radeon R9 380 or better)",
+    "儲存空間: 1 GB 可用空間"
+   ],
+   "recommended": []
+  },
+  {
+   "name": "Kawaii Kaiju: Beam!",
+   "id": "4795890",
+   "url": "https://store.steampowered.com/app/4795890/",
+   "released": "2026 年 11 月 28 日",
+   "price": "NT$ 86.00",
+   "discount": 20,
+   "minimum": [
+    "需要 64 位元的處理器及作業系統",
+    "作業系統: Windows 10+",
+    "處理器: Intel Core i3 / AMD Ryzen 3"
+   ],
+   "recommended": [
+    "需要 64 位元的處理器及作業系統"
+   ]
+  },
+  {
+   "name": "妖談2：四聖迷蹤 DLC",
+   "id": "5356280",
+   "url": "https://store.steampowered.com/app/5356280/",
+   "released": "2026 年 11 月 28 日",
+   "price": "NT$ 60.00",
+   "discount": 15,
+   "minimum": [
+    "需要 64 位元的處理器及作業系統",
+    "作業系統: Windows 10 1803 64-bit (build 17134) or newer",
+    "處理器: 64-bit (x86_64) dual-core, Intel Core i3 / AMD FX or better",
+    "記憶體: 8 GB 記憶體",
+    "顯示卡: Any DirectX 11 GPU / iGPU with Feature Level 11_0 and current driver (CPU encoding via OpenH264)",
+    "DirectX: 版本：11",
+    "儲存空間: 1 GB 可用空間",
+    "音效卡: Any WASAPI-compatible onboard audio (e.g. Realtek). No Stereo Mix needed",
+    "備註: WebView2 Evergreen Runtime required. 64-bit Windows only"
+   ],
+   "recommended": [
+    "需要 64 位元的處理器及作業系統",
+    "作業系統: Windows 10 2004+ / Windows 11 64-bit",
+    "處理器: Quad-core+, Intel Core i5 8th Gen+ / AMD Ryzen 5+",
+    "記憶體: 8 GB 記憶體",
+    "顯示卡: NVIDIA GTX 10xx+ (NVENC) / AMD RX 5xx+ (AMF) / Intel UHD 630+ (QSV) with current driver for 1080p60+ hardware encoding",
+    "DirectX: 版本：11",
+    "儲存空間: 1 GB 可用空間",
+    "音效卡: Any WASAPI-compatible audio",
+    "備註: 120 fps requires NVIDIA/AMD (Intel QSV capped at 60 fps). 4K60 wants discrete GPU + 16 GB RAM + SSD"
    ]
   }
  ]

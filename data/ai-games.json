@@ -1,14 +1,102 @@
 {
- "updated": "2026-11-28 05:10",
+ "updated": "2026-11-29 05:11",
  "source": "Steam 商店搜尋（AI 標籤 tag 7926・依上架日排序）",
  "count": 46,
  "stats": {
   "total": 46,
   "free": 0,
-  "coop": 3,
-  "demo": 8
+  "coop": 5,
+  "demo": 9
  },
  "games": [
+  {
+   "name": "Code Rescue Demo",
+   "id": "5534530",
+   "demo": true,
+   "url": "https://store.steampowered.com/app/5534530/",
+   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4951780/6668d68fbaed9c0c74fd386fd6650f641478e2c1/capsule_231x87.jpg?t=1795898578",
+   "released": "2026 年 11 月 28 日",
+   "price": "",
+   "free": false,
+   "discount": 0,
+   "platforms": [
+    "Win",
+    "Mac",
+    "Linux"
+   ],
+   "genres": [
+    "動作",
+    "獨立製作"
+   ],
+   "coop": true,
+   "single": false,
+   "multi": false
+  },
+  {
+   "name": "Cat Fight",
+   "id": "1622500",
+   "demo": false,
+   "url": "https://store.steampowered.com/app/1622500/",
+   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5534530/e2986a03397f7ad79db15efd246913f7af0dd709/capsule_231x87.jpg?t=1795892512",
+   "released": "2026 年 11 月 28 日",
+   "price": "NT$ 208.00",
+   "free": false,
+   "discount": 25,
+   "platforms": [
+    "Win"
+   ],
+   "genres": [
+    "動作",
+    "休閒",
+    "獨立製作"
+   ],
+   "coop": true,
+   "single": false,
+   "multi": false
+  },
+  {
+   "name": "Turf Wars: Slumika",
+   "id": "5344130",
+   "demo": false,
+   "url": "https://store.steampowered.com/app/5344130/",
+   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1622500/831892b6ebd57c017ff3663a14309582fce7ffde/capsule_231x87.jpg?t=1795886004",
+   "released": "2026 年 11 月 28 日",
+   "price": "NT$ 430.00",
+   "free": false,
+   "discount": 10,
+   "platforms": [
+    "Win"
+   ],
+   "genres": [
+    "休閒",
+    "獨立製作",
+    "免費遊玩"
+   ],
+   "coop": false,
+   "single": false,
+   "multi": false
+  },
+  {
+   "name": "和1000王子學中文",
+   "id": "5597310",
+   "demo": false,
+   "url": "https://store.steampowered.com/app/5597310/",
+   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5344130/299feff3178a6bb6194486688f92216b3e217940/capsule_231x87.jpg?t=1795844356",
+   "released": "2026 年 11 月 27 日",
+   "price": "",
+   "free": false,
+   "discount": 0,
+   "platforms": [
+    "Win"
+   ],
+   "genres": [
+    "角色扮演",
+    "策略"
+   ],
+   "coop": false,
+   "single": false,
+   "multi": false
+  },
   {
    "name": "Auto Fleet Command Demo",
    "id": "4918080",
@@ -36,7 +124,7 @@
    "id": "4861430",
    "demo": false,
    "url": "https://store.steampowered.com/app/4861430/",
-   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4918080/df934f53cf84633f01a46c2c4cda1b7990a40f1b/capsule_231x87.jpg?t=1795791869",
+   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4918080/df934f53cf84633f01a46c2c4cda1b7990a40f1b/capsule_231x87.jpg?t=1795849717",
    "released": "2026 年 11 月 27 日",
    "price": "NT$ 313.00",
    "free": false,
@@ -54,9 +142,9 @@
   },
   {
    "name": "LLM Tycoon",
-   "id": "5151540",
+   "id": "5164110",
    "demo": false,
-   "url": "https://store.steampowered.com/app/5151540/",
+   "url": "https://store.steampowered.com/app/5164110/",
    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4861430/614efdefaec1fb53307f4e885c4842866db31e9d/capsule_231x87.jpg?t=1795791615",
    "released": "2026 年 11 月 27 日",
    "price": "NT$ 157.00",
@@ -65,6 +153,28 @@
    "platforms": [
     "Win",
     "Mac"
+   ],
+   "genres": [
+    "獨立製作",
+    "模擬",
+    "策略"
+   ],
+   "coop": false,
+   "single": false,
+   "multi": false
+  },
+  {
+   "name": "Bio Inc. Total Defense",
+   "id": "5151540",
+   "demo": false,
+   "url": "https://store.steampowered.com/app/5151540/",
+   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164110/e28e6f85bffa6748d79d106e7db13690bddbf2cd/capsule_231x87.jpg?t=1795789706",
+   "released": "2026 年 11 月 27 日",
+   "price": "NT$ 142.00",
+   "free": false,
+   "discount": 67,
+   "platforms": [
+    "Win"
    ],
    "genres": [
     "冒險",
@@ -80,7 +190,7 @@
    "id": "5393140",
    "demo": false,
    "url": "https://store.steampowered.com/app/5393140/",
-   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151540/d0dd13dfa8d1918fcd875b455ab03753ad636f6d/capsule_231x87.jpg?t=1795798338",
+   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151540/d0dd13dfa8d1918fcd875b455ab03753ad636f6d/capsule_231x87.jpg?t=1795865408",
    "released": "2026 年 11 月 27 日",
    "price": "NT$ 196.00",
    "free": false,
@@ -569,11 +679,7 @@
    "platforms": [
     "Win"
    ],
-   "genres": [
-    "獨立製作",
-    "設計和繪圖",
-    "圖像編輯"
-   ],
+   "genres": [],
    "coop": false,
    "single": false,
    "multi": false
@@ -591,20 +697,16 @@
    "platforms": [
     "Win"
    ],
-   "genres": [
-    "獨立製作",
-    "模擬",
-    "免費遊玩"
-   ],
+   "genres": [],
    "coop": false,
    "single": false,
    "multi": false
   },
   {
    "name": "1000王子: ChouChou Condo（甜心公寓）- 桌面小工具",
-   "id": "5305200",
+   "id": "4702040",
    "demo": false,
-   "url": "https://store.steampowered.com/app/5305200/",
+   "url": "https://store.steampowered.com/app/4702040/",
    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5561030/ed679269a1a90cbe40b0a96738ab60f3cc3cfd2b/capsule_231x87.jpg?t=1795503950",
    "released": "2026 年 11 月 23 日",
    "price": "NT$ 24.00",
@@ -613,11 +715,25 @@
    "platforms": [
     "Win"
    ],
-   "genres": [
-    "免費遊玩",
-    "動畫和建模",
-    "設計和繪圖"
+   "genres": [],
+   "coop": false,
+   "single": false,
+   "multi": false
+  },
+  {
+   "name": "Dear President",
+   "id": "5305200",
+   "demo": false,
+   "url": "https://store.steampowered.com/app/5305200/",
+   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4702040/f465b31c05ced873d5a341f33fbfa3ebd511a2a4/capsule_231x87.jpg?t=1795503484",
+   "released": "2026 年 11 月 23 日",
+   "price": "NT$ 62.00",
+   "free": false,
+   "discount": 10,
+   "platforms": [
+    "Win"
    ],
+   "genres": [],
    "coop": false,
    "single": false,
    "multi": false
@@ -635,11 +751,7 @@
    "platforms": [
     "Win"
    ],
-   "genres": [
-    "休閒",
-    "獨立製作",
-    "模擬"
-   ],
+   "genres": [],
    "coop": false,
    "single": false,
    "multi": false
@@ -657,11 +769,7 @@
    "platforms": [
     "Win"
    ],
-   "genres": [
-    "冒險",
-    "休閒",
-    "模擬"
-   ],
+   "genres": [],
    "coop": false,
    "single": false,
    "multi": false
@@ -843,116 +951,6 @@
    "discount": 0,
    "platforms": [
     "Win"
-   ],
-   "genres": [],
-   "coop": false,
-   "single": false,
-   "multi": false
-  },
-  {
-   "name": "位于平行世界的我们 ~ Parallel Hearts ~",
-   "id": "5032040",
-   "demo": false,
-   "url": "https://store.steampowered.com/app/5032040/",
-   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198440/bc69f7f756a8b4e3051962857f07dcb99269d171/capsule_231x87.jpg?t=1795237018",
-   "released": "2026 年 11 月 20 日",
-   "price": "",
-   "free": false,
-   "discount": 0,
-   "platforms": [
-    "Win"
-   ],
-   "genres": [],
-   "coop": false,
-   "single": false,
-   "multi": false
-  },
-  {
-   "name": "100个师兄爱上我",
-   "id": "5539980",
-   "demo": false,
-   "url": "https://store.steampowered.com/app/5539980/",
-   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5032040/fb8c079f28081b7193dac8b3f0f7a3c6745f66f9/capsule_231x87.jpg?t=1795231163",
-   "released": "2026 年 11 月 20 日",
-   "price": "",
-   "free": false,
-   "discount": 0,
-   "platforms": [
-    "Win"
-   ],
-   "genres": [],
-   "coop": false,
-   "single": false,
-   "multi": false
-  },
-  {
-   "name": "Knights & Squires",
-   "id": "4913070",
-   "demo": false,
-   "url": "https://store.steampowered.com/app/4913070/",
-   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5539980/b6ed91f328e6b5c803924f933c4c5d4a88d6525b/capsule_231x87.jpg?t=1795269644",
-   "released": "2026 年 11 月 20 日",
-   "price": "NT$ 108.00",
-   "free": false,
-   "discount": 0,
-   "platforms": [
-    "Win"
-   ],
-   "genres": [],
-   "coop": false,
-   "single": false,
-   "multi": false
-  },
-  {
-   "name": "World of Mythos",
-   "id": "5526720",
-   "demo": false,
-   "url": "https://store.steampowered.com/app/5526720/",
-   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4913070/c4d7256624f3ec7b0eafe803556831bfbc365b5e/capsule_231x87.jpg?t=1795209235",
-   "released": "2026 年 11 月 20 日",
-   "price": "",
-   "free": false,
-   "discount": 0,
-   "platforms": [
-    "Win",
-    "Linux"
-   ],
-   "genres": [],
-   "coop": false,
-   "single": false,
-   "multi": false
-  },
-  {
-   "name": "Dispatch Simulator",
-   "id": "4430890",
-   "demo": false,
-   "url": "https://store.steampowered.com/app/4430890/",
-   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5526720/dbb5b83704db5993a4cd534e871e1f4b803e2ba5/capsule_231x87.jpg?t=1795208542",
-   "released": "2026 年 11 月 20 日",
-   "price": "NT$ 348.00",
-   "free": false,
-   "discount": 0,
-   "platforms": [
-    "Win"
-   ],
-   "genres": [],
-   "coop": false,
-   "single": false,
-   "multi": false
-  },
-  {
-   "name": "Booker Blitz - Wrestling Booker Simulator",
-   "id": "5472530",
-   "demo": false,
-   "url": "https://store.steampowered.com/app/5472530/",
-   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4430890/e34c95f3a93620be9d5476b08977d1bddadf0168/capsule_231x87.jpg?t=1795199266",
-   "released": "2026 年 11 月 20 日",
-   "price": "NT$ 282.00",
-   "free": false,
-   "discount": 25,
-   "platforms": [
-    "Win",
-    "Linux"
    ],
    "genres": [],
    "coop": false,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28 05:10",
+ "updated": "2026-11-29 05:11",
  "games": [
   {
    "key": "genshin",
@@ -9,7 +9,7 @@
    "sourceName": "Pocket Gamer（Genshin Impact codes）",
    "sourceUrl": "https://www.pocketgamer.com/genshin-impact/genshin-impact-codes/",
    "sourceUpdated": "November 01st, 2026 - new code added",
-   "retrieved": "2026-11-28",
+   "retrieved": "2026-11-29",
    "codes": [
     {
      "code": "PJ2KEBRAYSRM",
@@ -100,7 +100,7 @@
    "sourceName": "ONE eSports（HSR codes）× Hum-Bao/hoyoverse-codes 每日驗證",
    "sourceUrl": "https://www.oneesports.gg/honkai-star-rail/honkai-star-rail-codes-redeem/",
    "note": "活碼狀態由 Hum-Bao/hoyoverse-codes 每日更新清單交叉驗證（US 區）",
-   "retrieved": "2026-11-28",
+   "retrieved": "2026-11-29",
    "codes": [
     {
      "code": "STARRAILGIFT",
@@ -200,7 +200,7 @@
    "sourceName": "Pocket Gamer（Zenless Zone Zero codes）",
    "sourceUrl": "https://www.pocketgamer.com/zenless-zone-zero/codes/",
    "sourceUpdated": "August 02nd, 2026 - new code added",
-   "retrieved": "2026-11-28",
+   "retrieved": "2026-11-29",
    "codes": [
     {
      "code": "REMIELLE0729",
@@ -245,7 +245,7 @@
    "sourceName": "Pocket Gamer（Wuthering Waves codes）",
    "sourceUrl": "https://www.pocketgamer.com/wuthering-waves/codes/",
    "sourceUpdated": "November 01st, 2026 - checked for codes",
-   "retrieved": "2026-11-28",
+   "retrieved": "2026-11-29",
    "codes": [
     {
      "code": "F5F4D3B2A2",
@@ -461,9 +461,9 @@
    "redeemNote": "需遊戲內帳號 ID＋兌換驗證信（驗證碼 30 分鐘內有效）",
    "sourceName": "Pocket Gamer（Mobile Legends codes）",
    "sourceUrl": "https://www.pocketgamer.com/mobile-legends-bang-bang/redeem-codes/",
-   "sourceUpdated": "November 27th, 2026",
+   "sourceUpdated": "November 28th, 2026",
    "note": "來源以「目前可能可用」列示，且部分碼設有總兌換次數上限（先搶先贏）；一律標「未驗證」，領取失敗即已過期或額滿",
-   "retrieved": "2026-11-28",
+   "retrieved": "2026-11-29",
    "codes": [
     {
      "code": "se237hey1",
@@ -566,13 +566,19 @@
    "redeemNote": "輸入 DevPlay 帳號（遊戲內設定→Info 可查）；每序號一帳號限用一次",
    "sourceName": "Pocket Gamer（Cookie Run: Kingdom codes）",
    "sourceUrl": "https://www.pocketgamer.com/cookie-run-kingdom/codes/",
-   "sourceUpdated": "November 21st, 2026",
-   "retrieved": "2026-11-28",
+   "sourceUpdated": "November 28th, 2026",
+   "retrieved": "2026-11-29",
    "codes": [
     {
-     "code": "MISSEARTHBREAD26",
-     "reward": "水晶 ×1500＋其餘獎勵請於兌換時確認",
+     "code": "CRLOYLOYKRATHONG",
+     "reward": "水晶 ×1,000",
      "status": "active",
+     "sourceUrl": "https://www.pocketgamer.com/cookie-run-kingdom/codes/"
+    },
+    {
+     "code": "MISSEARTHBREAD26",
+     "reward": "獎勵請於兌換時確認",
+     "status": "expired",
      "sourceUrl": "https://www.pocketgamer.com/cookie-run-kingdom/codes/",
      "rewardUnresolved": true
     },
@@ -634,13 +640,6 @@
     },
     {
      "code": "CRKINTAIPEI2026",
-     "reward": "獎勵請於兌換時確認",
-     "status": "expired",
-     "sourceUrl": "https://www.pocketgamer.com/cookie-run-kingdom/codes/",
-     "rewardUnresolved": true
-    },
-    {
-     "code": "BACK2BASICS2026",
      "reward": "獎勵請於兌換時確認",
      "status": "expired",
      "sourceUrl": "https://www.pocketgamer.com/cookie-run-kingdom/codes/",

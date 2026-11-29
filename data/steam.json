@@ -1,8 +1,273 @@
 {
- "updated": "2026-11-28 05:10",
+ "updated": "2026-11-29 05:10",
  "source": "Steam 官方商店搜尋（依上架日排序・繁中篩選）",
- "count": 39,
+ "count": 16,
  "games": [
+  {
+   "name": "废土小饭馆",
+   "id": "5623170",
+   "url": "https://store.steampowered.com/app/5623170/",
+   "capsule": "",
+   "released": "2026 年 11 月 28 日",
+   "price": "NT$ 278.00",
+   "discount": 15,
+   "platforms": [
+    "Win",
+    "Mac"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5623170/73c25b7e1b716ec4ed01d2646e59a172fc2e6737/header.jpg?t=1795911421",
+   "genres": [
+    "動作",
+    "冒險",
+    "獨立製作"
+   ]
+  },
+  {
+   "name": "爆彈戰車：放置點擊 - 魂蝕艦",
+   "id": "5646550",
+   "url": "https://store.steampowered.com/app/5646550/",
+   "capsule": "",
+   "released": "2026 年 11 月 28 日",
+   "price": "NT$ 55.00",
+   "discount": 20,
+   "platforms": [
+    "Win"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5646550/5f73ab7d1c89dfb84fc61dc7facdc563597faf59/header.jpg?t=1795900811"
+  },
+  {
+   "name": "Mobile Phone Seller",
+   "id": "5591200",
+   "url": "https://store.steampowered.com/app/5591200/",
+   "capsule": "",
+   "released": "2026 年 11 月 28 日",
+   "price": "NT$ 64.00",
+   "discount": 41,
+   "platforms": [
+    "Win"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5591200/3ecf3b0d8f869e6d14b73ceed084c63b0f360f20/header.jpg?t=1795898772",
+   "genres": [
+    "獨立製作",
+    "模擬",
+    "策略"
+   ]
+  },
+  {
+   "name": "Astral Forge: Desktop Alchemist - Crafting License",
+   "id": "5590210",
+   "url": "https://store.steampowered.com/app/5590210/",
+   "capsule": "",
+   "released": "2026 年 11 月 28 日",
+   "price": "NT$ 95.00",
+   "discount": 0,
+   "platforms": [
+    "Win"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590210/527b47377417bd9ca2d90b5ac67b0cf761a90c97/header.jpg?t=1795882146",
+   "genres": [
+    "休閒",
+    "獨立製作",
+    "模擬"
+   ]
+  },
+  {
+   "name": "Astral Forge: Desktop Alchemist",
+   "id": "5617400",
+   "url": "https://store.steampowered.com/app/5617400/",
+   "capsule": "",
+   "released": "2026 年 11 月 28 日",
+   "price": "NT$ 198.00",
+   "discount": 10,
+   "platforms": [
+    "Win"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617400/972b00c2254d7ead91faa630c9d51bd805591819/header.jpg?t=1795879178",
+   "genres": [
+    "冒險",
+    "休閒",
+    "獨立製作"
+   ]
+  },
+  {
+   "name": "請別叫它糞作啊主播大人：HAPPY NANARU",
+   "id": "5507600",
+   "url": "https://store.steampowered.com/app/5507600/",
+   "capsule": "",
+   "released": "2026 年 11 月 28 日",
+   "price": "NT$ 63.00",
+   "discount": 10,
+   "platforms": [
+    "Win"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5507600/a4f27cb225f4e1ccfd298262769edb3b179182a0/header_tchinese.jpg?t=1795871282",
+   "genres": [
+    "工具",
+    "影片製作"
+   ]
+  },
+  {
+   "name": "NanaType",
+   "id": "5596460",
+   "url": "https://store.steampowered.com/app/5596460/",
+   "capsule": "",
+   "released": "2026 年 11 月 28 日",
+   "price": "NT$ 108.00",
+   "discount": 0,
+   "platforms": [
+    "Win",
+    "Mac"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5596460/2c03f81599344583a205c27c9deffd0676c0d983/header.jpg?t=1795870189",
+   "genres": [
+    "動作",
+    "冒險",
+    "獨立製作"
+   ]
+  },
+  {
+   "name": "The Old Circle: Ecos da Masmorra",
+   "id": "5587380",
+   "url": "https://store.steampowered.com/app/5587380/",
+   "capsule": "",
+   "released": "2026 年 11 月 28 日",
+   "price": "NT$ 97.00",
+   "discount": 10,
+   "platforms": [
+    "Win",
+    "Linux"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5587380/455341efaf2f2c13727121cc8e0363270599fd1a/header_tchinese.jpg?t=1795870656",
+   "genres": [
+    "獨立製作",
+    "角色扮演",
+    "策略"
+   ]
+  },
+  {
+   "name": "Plucked",
+   "id": "5594590",
+   "url": "https://store.steampowered.com/app/5594590/",
+   "capsule": "",
+   "released": "2026 年 11 月 28 日",
+   "price": "NT$ 131.00",
+   "discount": 25,
+   "platforms": [
+    "Win",
+    "Mac",
+    "Linux"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5594590/71d9db50d77206e942c1d3a2e95b1655c911c18a/header.jpg?t=1795879171",
+   "genres": [
+    "動作",
+    "休閒",
+    "獨立製作"
+   ]
+  },
+  {
+   "name": "Kawaii Kaiju: Beam!",
+   "id": "4795890",
+   "url": "https://store.steampowered.com/app/4795890/",
+   "capsule": "",
+   "released": "2026 年 11 月 28 日",
+   "price": "NT$ 86.00",
+   "discount": 20,
+   "platforms": [
+    "Win"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4795890/8bb9a1eaefb6daec34bd2103cbb6cb7ca4c97d2e/header_tchinese.jpg?t=1795858853",
+   "genres": [
+    "動作",
+    "冒險",
+    "休閒"
+   ]
+  },
+  {
+   "name": "妖談2：四聖迷蹤 DLC",
+   "id": "5356280",
+   "url": "https://store.steampowered.com/app/5356280/",
+   "capsule": "",
+   "released": "2026 年 11 月 28 日",
+   "price": "NT$ 60.00",
+   "discount": 15,
+   "platforms": [
+    "Win"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5356280/f6d1bbb85e27b8b464beee735212c2fd27c8989e/header.jpg?t=1795854660",
+   "genres": [
+    "影片製作"
+   ]
+  },
+  {
+   "name": "ScreenCam",
+   "id": "5505140",
+   "url": "https://store.steampowered.com/app/5505140/",
+   "capsule": "",
+   "released": "2026 年 11 月 28 日",
+   "price": "NT$ 253.00",
+   "discount": 15,
+   "platforms": [
+    "Win"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5505140/a00c245e95ca64e06f0632bfe3ef691c6eadc7fc/header_tchinese.jpg?t=1795861572",
+   "genres": [
+    "休閒",
+    "獨立製作",
+    "角色扮演"
+   ]
+  },
+  {
+   "name": "塔防山贼模拟器 - 主角穿越 Protagonist Pack",
+   "id": "5384970",
+   "url": "https://store.steampowered.com/app/5384970/",
+   "capsule": "",
+   "released": "2026 年 11 月 27 日",
+   "price": "NT$ 97.00",
+   "discount": 10,
+   "platforms": [
+    "Win"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5384970/d73dbbe0f6903629034e2d3418e2ff557d1434c5/header_tchinese.jpg?t=1795848011",
+   "genres": [
+    "休閒",
+    "獨立製作"
+   ]
+  },
+  {
+   "name": "一發收工",
+   "id": "5344130",
+   "url": "https://store.steampowered.com/app/5344130/",
+   "capsule": "",
+   "released": "2026 年 11 月 27 日",
+   "price": "NT$ 44.00",
+   "discount": 10,
+   "platforms": [
+    "Win"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5344130/da175c8376fc625623a1ff5fb271193fe9854d3d/header.jpg?t=1795844356",
+   "genres": [
+    "休閒",
+    "獨立製作",
+    "免費遊玩"
+   ]
+  },
+  {
+   "name": "和1000王子學中文",
+   "id": "4797640",
+   "url": "https://store.steampowered.com/app/4797640/",
+   "capsule": "",
+   "released": "2026 年 11 月 27 日",
+   "price": "",
+   "discount": 0,
+   "platforms": [
+    "Win"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4797640/ebb2168ad2d11a23c493f9871fd03c543d364e8b/header.jpg?t=1795836239",
+   "genres": [
+    "冒險",
+    "獨立製作"
+   ]
+  },
   {
    "name": "懦弱",
    "id": "4797630",
@@ -18,627 +283,6 @@
    "genres": [
     "冒險",
     "獨立製作"
-   ]
-  },
-  {
-   "name": "暴怒",
-   "id": "4797620",
-   "url": "https://store.steampowered.com/app/4797620/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 76.00",
-   "discount": 0,
-   "platforms": [
-    "Win"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4797620/050e8afc598774e1169656ce0796b31587793f29/header.jpg?t=1795836186",
-   "genres": [
-    "冒險",
-    "獨立製作"
-   ]
-  },
-  {
-   "name": "欺騙",
-   "id": "4797610",
-   "url": "https://store.steampowered.com/app/4797610/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 76.00",
-   "discount": 0,
-   "platforms": [
-    "Win"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4797610/79f8484732a0a783d08e3419ca8ee7a630add002/header.jpg?t=1795836165",
-   "genres": [
-    "冒險",
-    "獨立製作"
-   ]
-  },
-  {
-   "name": "如果你曾記得我",
-   "id": "5606640",
-   "url": "https://store.steampowered.com/app/5606640/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 76.00",
-   "discount": 0,
-   "platforms": [
-    "Win"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606640/7ba4c796b17a5d064a97b68753e1a2fbcde91151/header.jpg?t=1795832319",
-   "genres": [
-    "獨立製作",
-    "角色扮演",
-    "策略"
-   ]
-  },
-  {
-   "name": "Love is Undead",
-   "id": "5122760",
-   "url": "https://store.steampowered.com/app/5122760/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 126.00",
-   "discount": 20,
-   "platforms": [
-    "Win"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122760/ae7eb81585406f68f86970b65c5f9c578c02c16a/header.jpg?t=1795831467",
-   "genres": [
-    "動作",
-    "休閒",
-    "獨立製作"
-   ]
-  },
-  {
-   "name": "COSPECO: Greedy Bullets",
-   "id": "5052710",
-   "url": "https://store.steampowered.com/app/5052710/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 73.00",
-   "discount": 15,
-   "platforms": [
-    "Win"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5052710/d4716158fa20176c0281dfb592a3913529aebbb7/header.jpg?t=1795835683",
-   "genres": [
-    "休閒",
-    "獨立製作",
-    "角色扮演"
-   ]
-  },
-  {
-   "name": "抱歉，只有我一個男嘉賓",
-   "id": "5578650",
-   "url": "https://store.steampowered.com/app/5578650/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 159.00",
-   "discount": 20,
-   "platforms": [
-    "Win"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5578650/6cb674769e56d62e6df641136e779cee79239617/header.jpg?t=1795830511",
-   "genres": [
-    "休閒",
-    "獨立製作",
-    "大型多人連線"
-   ]
-  },
-  {
-   "name": "Lumanto",
-   "id": "4512860",
-   "url": "https://store.steampowered.com/app/4512860/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "",
-   "discount": 0,
-   "platforms": [
-    "Win"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4512860/4a9891ed7af7cff7c5b3f9e4f4dcfd9196bf84d9/header_tchinese.jpg?t=1795827436",
-   "genres": [
-    "冒險",
-    "休閒"
-   ]
-  },
-  {
-   "name": "NEKO-NIN exHeart SPIN! 2",
-   "id": "5672240",
-   "url": "https://store.steampowered.com/app/5672240/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 422.00",
-   "discount": 10,
-   "platforms": [
-    "Win"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672240/d3bc6abf770c2891a53e0ec7fdafc2d69aca7e05/header.jpg?t=1795825119",
-   "genres": [
-    "動作",
-    "冒險",
-    "休閒"
-   ]
-  },
-  {
-   "name": "TILELIA",
-   "id": "5489800",
-   "url": "https://store.steampowered.com/app/5489800/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "",
-   "discount": 0,
-   "platforms": [
-    "Win",
-    "Mac"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5489800/41855cc38976691bebb83b1cb75ae7569bbf247d/header.jpg?t=1795819422",
-   "genres": [
-    "動作",
-    "獨立製作",
-    "角色扮演"
-   ]
-  },
-  {
-   "name": "死靈法師：亡者復甦",
-   "id": "5420610",
-   "url": "https://store.steampowered.com/app/5420610/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 92.00",
-   "discount": 16,
-   "platforms": [
-    "Win"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5420610/2104aa4d671f5af8cc559765561100418a542f2d/header.jpg?t=1795817545",
-   "genres": [
-    "動作",
-    "休閒",
-    "獨立製作"
-   ]
-  },
-  {
-   "name": "Blackest Friday",
-   "id": "4836910",
-   "url": "https://store.steampowered.com/app/4836910/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 88.00",
-   "discount": 31,
-   "platforms": [
-    "Win"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4836910/26c9952c1b5e98c08548c4ae5fc931959e493661/header.jpg?t=1795812615",
-   "genres": [
-    "模擬"
-   ]
-  },
-  {
-   "name": "Grand Vista Hotel",
-   "id": "5535760",
-   "url": "https://store.steampowered.com/app/5535760/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 158.00",
-   "discount": 20,
-   "platforms": [
-    "Win"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5535760/f29ffb762b607adfad963ab26957710b4ba6c6eb/header.jpg?t=1795809687",
-   "genres": [
-    "動作",
-    "策略"
-   ]
-  },
-  {
-   "name": "戰車與投石機 - 支持者禮包",
-   "id": "5535770",
-   "url": "https://store.steampowered.com/app/5535770/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 108.00",
-   "discount": 0,
-   "platforms": [
-    "Win",
-    "Linux"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5535770/2817a2bf8f13300304c17cbe5cf9ea5fddd90940/header.jpg?t=1795809655",
-   "genres": [
-    "動作",
-    "策略"
-   ]
-  },
-  {
-   "name": "戰車與投石機 - 全部升級與外觀解鎖",
-   "id": "5349000",
-   "url": "https://store.steampowered.com/app/5349000/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 48.00",
-   "discount": 0,
-   "platforms": [
-    "Win",
-    "Linux"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5349000/5c054fd6a15a3a447e337bcc0a98d9b04d808d85/header_tchinese.jpg?t=1795809535",
-   "genres": [
-    "休閒",
-    "獨立製作",
-    "免費遊玩"
-   ]
-  },
-  {
-   "name": "Coloring Voxels - Advent 2 Pack",
-   "id": "4396160",
-   "url": "https://store.steampowered.com/app/4396160/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 48.00",
-   "discount": 0,
-   "platforms": [
-    "Win",
-    "Mac",
-    "Linux"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4396160/cb762e0c29ee6226d62f2219151bd26cf7c5be14/header_tchinese.jpg?t=1795809490",
-   "genres": [
-    "休閒",
-    "獨立製作",
-    "模擬"
-   ]
-  },
-  {
-   "name": "WooLoop - Advent 4 Pack",
-   "id": "5535750",
-   "url": "https://store.steampowered.com/app/5535750/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 25.00",
-   "discount": 0,
-   "platforms": [
-    "Win",
-    "Mac",
-    "Linux"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5535750/03021ba78ab0f4ee30dc6d4767197c0904235c47/header.jpg?t=1795808804",
-   "genres": [
-    "動作"
-   ]
-  },
-  {
-   "name": "戰車與投石機",
-   "id": "5165650",
-   "url": "https://store.steampowered.com/app/5165650/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 222.00",
-   "discount": 20,
-   "platforms": [
-    "Win",
-    "Linux"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165650/67543ef2f2552c0ee94b130e869d0a46d868dc56/header.jpg?t=1795822727",
-   "genres": [
-    "動作",
-    "冒險",
-    "獨立製作"
-   ]
-  },
-  {
-   "name": "Mind the Clown: Reborn",
-   "id": "5577430",
-   "url": "https://store.steampowered.com/app/5577430/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 105.00",
-   "discount": 40,
-   "platforms": [
-    "Win"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5577430/d76f1a0259b7bc8a57848d1f0ee8caa3fda8345f/header.jpg?t=1795808162",
-   "genres": [
-    "動作",
-    "休閒",
-    "獨立製作"
-   ]
-  },
-  {
-   "name": "Bedtime Survivors",
-   "id": "5629550",
-   "url": "https://store.steampowered.com/app/5629550/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 86.00",
-   "discount": 20,
-   "platforms": [
-    "Win"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5629550/33403ee09f6a25bc8dbd1079da8417f82c29e67a/header_tchinese.jpg?t=1795805840",
-   "genres": [
-    "休閒",
-    "獨立製作",
-    "模擬"
-   ]
-  },
-  {
-   "name": "Townlet - Nordic Theme",
-   "id": "5512220",
-   "url": "https://store.steampowered.com/app/5512220/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 95.00",
-   "discount": 0,
-   "platforms": [
-    "Win"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5512220/2ff02b152682288b7abeee7a5236f68b69169660/header.jpg?t=1795805047"
-  },
-  {
-   "name": "Tilt Siege",
-   "id": "4989670",
-   "url": "https://store.steampowered.com/app/4989670/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 134.00",
-   "discount": 15,
-   "platforms": [
-    "Win"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4989670/f722f2a994b9a29eaa7d4d4daaef9197b9a2e3f7/header.jpg?t=1795803909",
-   "genres": [
-    "休閒",
-    "模擬",
-    "策略"
-   ]
-  },
-  {
-   "name": "Screen Survivors - Supporter Pack",
-   "id": "4459990",
-   "url": "https://store.steampowered.com/app/4459990/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 56.00",
-   "discount": 11,
-   "platforms": [
-    "Win"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459990/d71cb971bb673f7e34d1968b6c44485ffb33bd50/header_tchinese.jpg?t=1795803862",
-   "genres": [
-    "休閒",
-    "模擬",
-    "策略"
-   ]
-  },
-  {
-   "name": "摸魚幸存者",
-   "id": "5599250",
-   "url": "https://store.steampowered.com/app/5599250/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 60.00",
-   "discount": 30,
-   "platforms": [
-    "Win"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5599250/228a12dcfd03789b74321c81f4cb9a594b5a775f/header.jpg?t=1795803139",
-   "genres": [
-    "策略"
-   ]
-  },
-  {
-   "name": "EXORCISMUS: Vade Retro Satana",
-   "id": "4469040",
-   "url": "https://store.steampowered.com/app/4469040/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 102.00",
-   "discount": 45,
-   "platforms": [
-    "Win",
-    "Mac",
-    "Linux"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4469040/29b247db90c06fbe726ce11a29e77abf24d9b7e8/header.jpg?t=1795802536",
-   "genres": [
-    "休閒",
-    "獨立製作"
-   ]
-  },
-  {
-   "name": "Catollector",
-   "id": "5617920",
-   "url": "https://store.steampowered.com/app/5617920/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 48.00",
-   "discount": 36,
-   "platforms": [
-    "Win"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617920/d3d31e9df953cee41089b7ca48206935872d568b/header.jpg?t=1795802530"
-  },
-  {
-   "name": "HOOD",
-   "id": "5304760",
-   "url": "https://store.steampowered.com/app/5304760/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 126.00",
-   "discount": 20,
-   "platforms": [
-    "Win"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5304760/c53a95359330b1fc56fffac96403fc535743abf1/header.jpg?t=1795802406",
-   "genres": [
-    "休閒",
-    "獨立製作",
-    "模擬"
-   ]
-  },
-  {
-   "name": "Scentkeeper: Tidy Up the Perfume Archive!",
-   "id": "4332440",
-   "url": "https://store.steampowered.com/app/4332440/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 97.00",
-   "discount": 10,
-   "platforms": [
-    "Win"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4332440/28cf2cccf400a2bb7ce1a7027b0f2b7369eb8b00/header.jpg?t=1795802293",
-   "genres": [
-    "冒險",
-    "獨立製作",
-    "角色扮演"
-   ]
-  },
-  {
-   "name": "Vagrus - The Riven Realms Vocative Supporter Pack",
-   "id": "5364230",
-   "url": "https://store.steampowered.com/app/5364230/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 179.00",
-   "discount": 10,
-   "platforms": [
-    "Win",
-    "Mac",
-    "Linux"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5364230/2b2c431829b044b979e1342d23e63891b80dc0f4/header.jpg?t=1795801679",
-   "genres": [
-    "休閒",
-    "獨立製作",
-    "模擬"
-   ]
-  },
-  {
-   "name": "Winky!: Find the Golden Ticket",
-   "id": "4636230",
-   "url": "https://store.steampowered.com/app/4636230/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 162.00",
-   "discount": 25,
-   "platforms": [
-    "Win"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4636230/a685d60853f724a436241ad79f08b128ccb06335/header.jpg?t=1795801839",
-   "genres": [
-    "獨立製作",
-    "策略"
-   ]
-  },
-  {
-   "name": "Ghost Master: Resurrection | Sands of the Damned",
-   "id": "5590790",
-   "url": "https://store.steampowered.com/app/5590790/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 108.00",
-   "discount": 0,
-   "platforms": [
-    "Win"
-   ]
-  },
-  {
-   "name": "Battlethorne: Reckoning",
-   "id": "5568830",
-   "url": "https://store.steampowered.com/app/5568830/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 118.00",
-   "discount": 20,
-   "platforms": [
-    "Win"
-   ]
-  },
-  {
-   "name": "Awake or Sleep: Anomaly",
-   "id": "5556170",
-   "url": "https://store.steampowered.com/app/5556170/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 138.00",
-   "discount": 30,
-   "platforms": [
-    "Win"
-   ]
-  },
-  {
-   "name": "Drawbacks: Draw, Guess, Sabotage",
-   "id": "4727970",
-   "url": "https://store.steampowered.com/app/4727970/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 41.00",
-   "discount": 41,
-   "platforms": [
-    "Win"
-   ]
-  },
-  {
-   "name": "《NBA 2K27》職業通行證：第3季",
-   "id": "4357660",
-   "url": "https://store.steampowered.com/app/4357660/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 300.00",
-   "discount": 0,
-   "platforms": [
-    "Win"
-   ]
-  },
-  {
-   "name": "《NBA 2K27》名人堂通行證：第3季",
-   "id": "4357670",
-   "url": "https://store.steampowered.com/app/4357670/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 590.00",
-   "discount": 0,
-   "platforms": [
-    "Win"
-   ]
-  },
-  {
-   "name": "《NBA 2K27》MyCAREER特典優惠：第3季",
-   "id": "4357690",
-   "url": "https://store.steampowered.com/app/4357690/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 590.00",
-   "discount": 0,
-   "platforms": [
-    "Win"
-   ]
-  },
-  {
-   "name": "《NBA 2K27》MyTEAM特典優惠：第3季",
-   "id": "5572530",
-   "url": "https://store.steampowered.com/app/5572530/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 590.00",
-   "discount": 0,
-   "platforms": [
-    "Win"
-   ]
-  },
-  {
-   "name": "Tinsel Tumble",
-   "id": "5569910",
-   "url": "https://store.steampowered.com/app/5569910/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 158.00",
-   "discount": 20,
-   "platforms": [
-    "Win",
-    "Mac",
-    "Linux"
    ]
   }
  ]
