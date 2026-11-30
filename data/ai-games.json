@@ -1,14 +1,37 @@
 {
- "updated": "2026-11-29 05:11",
+ "updated": "2026-11-30 05:10",
  "source": "Steam 商店搜尋（AI 標籤 tag 7926・依上架日排序）",
  "count": 46,
  "stats": {
   "total": 46,
   "free": 0,
-  "coop": 5,
-  "demo": 9
+  "coop": 7,
+  "demo": 10
  },
  "games": [
+  {
+   "name": "美少女夢工場: 預言之子 試玩版",
+   "id": "4951780",
+   "demo": true,
+   "url": "https://store.steampowered.com/app/4951780/",
+   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3516400/1d636532b2871610fc0af223a9348c560415e1f1/capsule_231x87_tchinese.jpg?t=1796014625",
+   "released": "2026 年 11 月 29 日",
+   "price": "",
+   "free": false,
+   "discount": 0,
+   "platforms": [
+    "Win",
+    "Mac",
+    "Linux"
+   ],
+   "genres": [
+    "冒險",
+    "獨立製作"
+   ],
+   "coop": false,
+   "single": false,
+   "multi": false
+  },
   {
    "name": "Code Rescue Demo",
    "id": "5534530",
@@ -403,7 +426,7 @@
     "模擬",
     "免費遊玩"
    ],
-   "coop": false,
+   "coop": true,
    "single": false,
    "multi": false
   },
@@ -412,7 +435,7 @@
    "id": "1550920",
    "demo": false,
    "url": "https://store.steampowered.com/app/1550920/",
-   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058500/8f751ddbe98a12040d80bac83e58b7aa6ba99f95/capsule_231x87.jpg?t=1795726855",
+   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058500/8f751ddbe98a12040d80bac83e58b7aa6ba99f95/capsule_231x87.jpg?t=1796012179",
    "released": "2026 年 11 月 25 日",
    "price": "",
    "free": false,
@@ -539,9 +562,9 @@
   },
   {
    "name": "Desktop Bonsai Towns Demo",
-   "id": "5527800",
+   "id": "5612290",
    "demo": true,
-   "url": "https://store.steampowered.com/app/5527800/",
+   "url": "https://store.steampowered.com/app/5612290/",
    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5683460/ab5fa7cd3f0de97a9c97887f89ac0f31fcd92ef0/capsule_231x87.jpg?t=1795562585",
    "released": "2026 年 11 月 24 日",
    "price": "",
@@ -549,6 +572,30 @@
    "discount": 0,
    "platforms": [
     "Win"
+   ],
+   "genres": [
+    "動作",
+    "冒險",
+    "獨立製作"
+   ],
+   "coop": true,
+   "single": false,
+   "multi": false
+  },
+  {
+   "name": "Zotenhold Demo",
+   "id": "5527800",
+   "demo": true,
+   "url": "https://store.steampowered.com/app/5527800/",
+   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5612290/7c86c5f0ce36179cc9963aaaaa796cf0f48f18b4/capsule_231x87.jpg?t=1795547288",
+   "released": "2026 年 11 月 24 日",
+   "price": "",
+   "free": false,
+   "discount": 0,
+   "platforms": [
+    "Win",
+    "Mac",
+    "Linux"
    ],
    "genres": [
     "休閒",
@@ -635,11 +682,7 @@
    "platforms": [
     "Win"
    ],
-   "genres": [
-    "冒險",
-    "獨立製作",
-    "角色扮演"
-   ],
+   "genres": [],
    "coop": false,
    "single": false,
    "multi": false
@@ -657,11 +700,7 @@
    "platforms": [
     "Win"
    ],
-   "genres": [
-    "動作",
-    "獨立製作",
-    "角色扮演"
-   ],
+   "genres": [],
    "coop": false,
    "single": false,
    "multi": false
@@ -912,43 +951,6 @@
    "price": "NT$ 97.00",
    "free": false,
    "discount": 17,
-   "platforms": [
-    "Win"
-   ],
-   "genres": [],
-   "coop": false,
-   "single": false,
-   "multi": false
-  },
-  {
-   "name": "Dominion Arena Demo",
-   "id": "5528190",
-   "demo": true,
-   "url": "https://store.steampowered.com/app/5528190/",
-   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495300/55710970cbb619e65a290256251601da3444e3b5/capsule_231x87.jpg?t=1795295103",
-   "released": "2026 年 11 月 21 日",
-   "price": "",
-   "free": false,
-   "discount": 0,
-   "platforms": [
-    "Win",
-    "Linux"
-   ],
-   "genres": [],
-   "coop": false,
-   "single": false,
-   "multi": false
-  },
-  {
-   "name": "Zephyr's World",
-   "id": "5198440",
-   "demo": false,
-   "url": "https://store.steampowered.com/app/5198440/",
-   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5528190/50bc94d78f8a17b3d22e6d3dc58ab863d0939071/capsule_231x87.jpg?t=1795266253",
-   "released": "2026 年 11 月 21 日",
-   "price": "NT$ 108.00",
-   "free": false,
-   "discount": 0,
    "platforms": [
     "Win"
    ],

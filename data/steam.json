@@ -1,8 +1,456 @@
 {
- "updated": "2026-11-29 05:10",
+ "updated": "2026-11-30 05:10",
  "source": "Steam 官方商店搜尋（依上架日排序・繁中篩選）",
- "count": 16,
+ "count": 27,
  "games": [
+  {
+   "name": "Frontier Forge",
+   "id": "5220670",
+   "url": "https://store.steampowered.com/app/5220670/",
+   "capsule": "",
+   "released": "2026 年 11 月 29 日",
+   "price": "NT$ 203.00",
+   "discount": 10,
+   "platforms": [
+    "Win"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5220670/b81d641827d7d4c02969f25055be212060cbf391/header.jpg?t=1796012890",
+   "genres": [
+    "動作",
+    "冒險",
+    "休閒"
+   ]
+  },
+  {
+   "name": "BE@RBRICK HEROES",
+   "id": "4416070",
+   "url": "https://store.steampowered.com/app/4416070/",
+   "capsule": "",
+   "released": "2026 年 11 月 29 日",
+   "price": "",
+   "discount": 0,
+   "platforms": [
+    "Win",
+    "Mac"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4416070/e56fbb76084379caa4227e66387a395fa9357e74/header.jpg?t=1796007577",
+   "genres": [
+    "休閒",
+    "獨立製作"
+   ]
+  },
+  {
+   "name": "空心·遺屍",
+   "id": "5601290",
+   "url": "https://store.steampowered.com/app/5601290/",
+   "capsule": "",
+   "released": "2026 年 11 月 29 日",
+   "price": "NT$ 73.00",
+   "discount": 15,
+   "platforms": [
+    "Win",
+    "Mac",
+    "Linux"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5601290/2d5227f88af5a5664aea1eab90ed02c47be11c34/header.jpg?t=1796007455",
+   "genres": [
+    "冒險",
+    "休閒",
+    "角色扮演"
+   ]
+  },
+  {
+   "name": "勇者喵傳說 - 第二章：晴信與最後一顆丸子",
+   "id": "5235560",
+   "url": "https://store.steampowered.com/app/5235560/",
+   "capsule": "",
+   "released": "2026 年 11 月 29 日",
+   "price": "NT$ 86.00",
+   "discount": 0,
+   "platforms": [
+    "Win"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5235560/327c64b12f28b4533308a136cb3462ab0b524310/header.jpg?t=1796007373",
+   "genres": [
+    "動作",
+    "獨立製作"
+   ]
+  },
+  {
+   "name": "Zombie Day Protocol",
+   "id": "2144410",
+   "url": "https://store.steampowered.com/app/2144410/",
+   "capsule": "",
+   "released": "2026 年 11 月 29 日",
+   "price": "NT$ 89.00",
+   "discount": 30,
+   "platforms": [
+    "Win"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2144410/db219e95d848876bc48da28bde99431596e552fc/header.jpg?t=1796006364",
+   "genres": [
+    "休閒",
+    "模擬",
+    "運動"
+   ]
+  },
+  {
+   "name": "SimFootball",
+   "id": "5137580",
+   "url": "https://store.steampowered.com/app/5137580/",
+   "capsule": "",
+   "released": "2026 年 11 月 29 日",
+   "price": "NT$ 102.00",
+   "discount": 20,
+   "platforms": [
+    "Win"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5137580/da5c48226b84962b26a5d91561694c9865554cf1/header.jpg?t=1796004990",
+   "genres": [
+    "休閒",
+    "獨立製作",
+    "角色扮演"
+   ]
+  },
+  {
+   "name": "Esper Overload",
+   "id": "5564550",
+   "url": "https://store.steampowered.com/app/5564550/",
+   "capsule": "",
+   "released": "2026 年 11 月 29 日",
+   "price": "NT$ 28.00",
+   "discount": 42,
+   "platforms": [
+    "Win"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5564550/eb0408157cd4bf244855250f8679a57f7b12f68e/header.jpg?t=1796004497",
+   "genres": [
+    "動作",
+    "休閒",
+    "獨立製作"
+   ]
+  },
+  {
+   "name": "Glacier Fishing",
+   "id": "5193770",
+   "url": "https://store.steampowered.com/app/5193770/",
+   "capsule": "",
+   "released": "2026 年 11 月 29 日",
+   "price": "NT$ 150.00",
+   "discount": 20,
+   "platforms": [
+    "Win",
+    "Mac",
+    "Linux"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5193770/7e8ed7f2d5f727e2624523162d974f5478fb970a/header_tchinese.jpg?t=1796003943",
+   "genres": [
+    "休閒",
+    "獨立製作",
+    "模擬"
+   ]
+  },
+  {
+   "name": "戀戀垂釣錄",
+   "id": "5634170",
+   "url": "https://store.steampowered.com/app/5634170/",
+   "capsule": "",
+   "released": "2026 年 11 月 29 日",
+   "price": "NT$ 102.00",
+   "discount": 20,
+   "platforms": [
+    "Win",
+    "Mac"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5634170/c594894467f96291359630ee783de4522709a12b/header.jpg?t=1796003863",
+   "genres": [
+    "休閒",
+    "獨立製作",
+    "模擬"
+   ]
+  },
+  {
+   "name": "戀戀垂釣錄 - 高級裝飾支持包",
+   "id": "5583950",
+   "url": "https://store.steampowered.com/app/5583950/",
+   "capsule": "",
+   "released": "2026 年 11 月 29 日",
+   "price": "NT$ 38.00",
+   "discount": 21,
+   "platforms": [
+    "Win",
+    "Mac"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5583950/b3e68771e722d004f5b560df5bfcf2aae225ae7d/header.jpg?t=1796001813",
+   "genres": [
+    "休閒",
+    "獨立製作"
+   ]
+  },
+  {
+   "name": "艾莉絲的放置日誌",
+   "id": "1577798",
+   "url": "https://store.steampowered.com/app/1577798/",
+   "capsule": "",
+   "released": "2026 年 11 月 29 日",
+   "price": "NT$ 142.00",
+   "discount": 10,
+   "platforms": [
+    "Win"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1577798/a251f67402fbc801d3727ba7c690c29c444d5b80/header.jpg?t=1796000088",
+   "genres": [
+    "休閒",
+    "模擬",
+    "策略"
+   ]
+  },
+  {
+   "name": "Pixel Puzzles Illustrations & Anime: Graffiti 2",
+   "id": "5513330",
+   "url": "https://store.steampowered.com/app/5513330/",
+   "capsule": "",
+   "released": "2026 年 11 月 29 日",
+   "price": "NT$ 156.00",
+   "discount": 25,
+   "platforms": [
+    "Win"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5513330/d2d60ce7df72c2cc2ad192350149b5bdc2d9a0d1/header.jpg?t=1796006925",
+   "genres": [
+    "動作",
+    "休閒",
+    "獨立製作"
+   ]
+  },
+  {
+   "name": "Jester`s Anger",
+   "id": "4264000",
+   "url": "https://store.steampowered.com/app/4264000/",
+   "capsule": "",
+   "released": "2026 年 11 月 29 日",
+   "price": "NT$ 86.00",
+   "discount": 0,
+   "platforms": [
+    "Win"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4264000/249c490f18a23bf4d0b6ba0c632a0bdf2b702104/header_tchinese.jpg?t=1795993723",
+   "genres": [
+    "冒險",
+    "休閒",
+    "獨立製作"
+   ]
+  },
+  {
+   "name": "獵戶座之藍",
+   "id": "5189950",
+   "url": "https://store.steampowered.com/app/5189950/",
+   "capsule": "",
+   "released": "2026 年 11 月 29 日",
+   "price": "NT$ 270.00",
+   "discount": 15,
+   "platforms": [
+    "Win"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5189950/a88e7eae1eaf0b47c56b4e0ede9b2a24f618ec1d/header.jpg?t=1795992929",
+   "genres": [
+    "動作",
+    "冒險",
+    "休閒"
+   ]
+  },
+  {
+   "name": "Winx Club - Moonlight Quest",
+   "id": "4298340",
+   "url": "https://store.steampowered.com/app/4298340/",
+   "capsule": "",
+   "released": "2026 年 11 月 29 日",
+   "price": "NT$ 668.00",
+   "discount": 0,
+   "platforms": [
+    "Win"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4298340/8b6fe21d585b17cc602270bf278d234a8ba1868b/header.jpg?t=1795992342",
+   "genres": [
+    "動作",
+    "休閒",
+    "獨立製作"
+   ]
+  },
+  {
+   "name": "BumperMania",
+   "id": "4824200",
+   "url": "https://store.steampowered.com/app/4824200/",
+   "capsule": "",
+   "released": "2026 年 11 月 29 日",
+   "price": "NT$ 158.00",
+   "discount": 20,
+   "platforms": [
+    "Win"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824200/f71c057eede53b533e4942fef9da624fd35edf4e/header.jpg?t=1795972425",
+   "genres": [
+    "動作",
+    "休閒",
+    "獨立製作"
+   ]
+  },
+  {
+   "name": "Desert Survival",
+   "id": "5205170",
+   "url": "https://store.steampowered.com/app/5205170/",
+   "capsule": "",
+   "released": "2026 年 11 月 29 日",
+   "price": "",
+   "discount": 0,
+   "platforms": [
+    "Win"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5205170/94930eda8c93322ac71738b4323e7760f8329821/header.jpg?t=1795971601",
+   "genres": [
+    "休閒",
+    "獨立製作",
+    "策略"
+   ]
+  },
+  {
+   "name": "散櫻亂武 ~絢爛競演~",
+   "id": "4881420",
+   "url": "https://store.steampowered.com/app/4881420/",
+   "capsule": "",
+   "released": "2026 年 11 月 29 日",
+   "price": "NT$ 313.00",
+   "discount": 10,
+   "platforms": [
+    "Win",
+    "Mac"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4881420/9f04874b2796ca0f17aedbae24ead9522ef53f63/header.jpg?t=1795965670",
+   "genres": [
+    "休閒",
+    "策略"
+   ]
+  },
+  {
+   "name": "En Garde Gambit",
+   "id": "3543160",
+   "url": "https://store.steampowered.com/app/3543160/",
+   "capsule": "",
+   "released": "2026 年 11 月 29 日",
+   "price": "NT$ 93.00",
+   "discount": 21,
+   "platforms": [
+    "Win"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543160/511b1a926a2b9fc720b2f2f86d8ad60c12239193/header_tchinese.jpg?t=1795964413",
+   "genres": [
+    "策略"
+   ]
+  },
+  {
+   "name": "散櫻亂武 ~絢爛競演~ 「異相」女神",
+   "id": "4966990",
+   "url": "https://store.steampowered.com/app/4966990/",
+   "capsule": "",
+   "released": "2026 年 11 月 29 日",
+   "price": "NT$ 248.00",
+   "discount": 0,
+   "platforms": [
+    "Win",
+    "Mac"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4966990/0a4297b6810742ef70016a8c1515be07e3107bb7/header.jpg?t=1795964378",
+   "genres": [
+    "獨立製作",
+    "角色扮演",
+    "策略"
+   ]
+  },
+  {
+   "name": "Arcane Abyss（奧術深淵）",
+   "id": "5568270",
+   "url": "https://store.steampowered.com/app/5568270/",
+   "capsule": "",
+   "released": "2026 年 11 月 29 日",
+   "price": "NT$ 261.00",
+   "discount": 15,
+   "platforms": [
+    "Win"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5568270/2cd7ccd6c39eb07e14781dc2b22ea5498f3bd742/header.jpg?t=1795963373"
+  },
+  {
+   "name": "Just Take Me to My Floor!",
+   "id": "5416880",
+   "url": "https://store.steampowered.com/app/5416880/",
+   "capsule": "",
+   "released": "2026 年 11 月 29 日",
+   "price": "NT$ 51.00",
+   "discount": 41,
+   "platforms": [
+    "Win"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5416880/97583d70b143ced260319c5641d0a1d18757e64c/header_tchinese.jpg?t=1795957943",
+   "genres": [
+    "休閒",
+    "獨立製作",
+    "模擬"
+   ]
+  },
+  {
+   "name": "THE BACKLOG - Dog Collection",
+   "id": "5416870",
+   "url": "https://store.steampowered.com/app/5416870/",
+   "capsule": "",
+   "released": "2026 年 11 月 29 日",
+   "price": "NT$ 48.00",
+   "discount": 0,
+   "platforms": [
+    "Win"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5416870/2b2435f67ad52a897aeb25e27187dcde5888b6dd/header_tchinese.jpg?t=1795957925",
+   "genres": [
+    "休閒",
+    "獨立製作",
+    "模擬"
+   ]
+  },
+  {
+   "name": "THE BACKLOG - Cat Collection",
+   "id": "5577930",
+   "url": "https://store.steampowered.com/app/5577930/",
+   "capsule": "",
+   "released": "2026 年 11 月 29 日",
+   "price": "NT$ 48.00",
+   "discount": 0,
+   "platforms": [
+    "Win"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5577930/0dca80c5a54785f77cd61fc7a1ed32e987be5f76/header_tchinese.jpg?t=1795948616",
+   "genres": [
+    "獨立製作",
+    "模擬"
+   ]
+  },
+  {
+   "name": "鬼屋製造造器",
+   "id": "5671900",
+   "url": "https://store.steampowered.com/app/5671900/",
+   "capsule": "",
+   "released": "2026 年 11 月 29 日",
+   "price": "NT$ 125.00",
+   "discount": 16,
+   "platforms": [
+    "Win",
+    "Mac"
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5671900/da77216d87dabbbe533fdaeb076563e33cd4d487/header.jpg?t=1795946044",
+   "genres": [
+    "動作",
+    "休閒",
+    "獨立製作"
+   ]
+  },
   {
    "name": "废土小饭馆",
    "id": "5623170",
@@ -24,8 +472,8 @@
   },
   {
    "name": "爆彈戰車：放置點擊 - 魂蝕艦",
-   "id": "5646550",
-   "url": "https://store.steampowered.com/app/5646550/",
+   "id": "5587640",
+   "url": "https://store.steampowered.com/app/5587640/",
    "capsule": "",
    "released": "2026 年 11 月 28 日",
    "price": "NT$ 55.00",
@@ -33,256 +481,11 @@
    "platforms": [
     "Win"
    ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5646550/5f73ab7d1c89dfb84fc61dc7facdc563597faf59/header.jpg?t=1795900811"
-  },
-  {
-   "name": "Mobile Phone Seller",
-   "id": "5591200",
-   "url": "https://store.steampowered.com/app/5591200/",
-   "capsule": "",
-   "released": "2026 年 11 月 28 日",
-   "price": "NT$ 64.00",
-   "discount": 41,
-   "platforms": [
-    "Win"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5591200/3ecf3b0d8f869e6d14b73ceed084c63b0f360f20/header.jpg?t=1795898772",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5587640/4e7a27f43e605c3640043c344ae0839a1de64d93/header.jpg?t=1796011185",
    "genres": [
     "獨立製作",
     "模擬",
     "策略"
-   ]
-  },
-  {
-   "name": "Astral Forge: Desktop Alchemist - Crafting License",
-   "id": "5590210",
-   "url": "https://store.steampowered.com/app/5590210/",
-   "capsule": "",
-   "released": "2026 年 11 月 28 日",
-   "price": "NT$ 95.00",
-   "discount": 0,
-   "platforms": [
-    "Win"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590210/527b47377417bd9ca2d90b5ac67b0cf761a90c97/header.jpg?t=1795882146",
-   "genres": [
-    "休閒",
-    "獨立製作",
-    "模擬"
-   ]
-  },
-  {
-   "name": "Astral Forge: Desktop Alchemist",
-   "id": "5617400",
-   "url": "https://store.steampowered.com/app/5617400/",
-   "capsule": "",
-   "released": "2026 年 11 月 28 日",
-   "price": "NT$ 198.00",
-   "discount": 10,
-   "platforms": [
-    "Win"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617400/972b00c2254d7ead91faa630c9d51bd805591819/header.jpg?t=1795879178",
-   "genres": [
-    "冒險",
-    "休閒",
-    "獨立製作"
-   ]
-  },
-  {
-   "name": "請別叫它糞作啊主播大人：HAPPY NANARU",
-   "id": "5507600",
-   "url": "https://store.steampowered.com/app/5507600/",
-   "capsule": "",
-   "released": "2026 年 11 月 28 日",
-   "price": "NT$ 63.00",
-   "discount": 10,
-   "platforms": [
-    "Win"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5507600/a4f27cb225f4e1ccfd298262769edb3b179182a0/header_tchinese.jpg?t=1795871282",
-   "genres": [
-    "工具",
-    "影片製作"
-   ]
-  },
-  {
-   "name": "NanaType",
-   "id": "5596460",
-   "url": "https://store.steampowered.com/app/5596460/",
-   "capsule": "",
-   "released": "2026 年 11 月 28 日",
-   "price": "NT$ 108.00",
-   "discount": 0,
-   "platforms": [
-    "Win",
-    "Mac"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5596460/2c03f81599344583a205c27c9deffd0676c0d983/header.jpg?t=1795870189",
-   "genres": [
-    "動作",
-    "冒險",
-    "獨立製作"
-   ]
-  },
-  {
-   "name": "The Old Circle: Ecos da Masmorra",
-   "id": "5587380",
-   "url": "https://store.steampowered.com/app/5587380/",
-   "capsule": "",
-   "released": "2026 年 11 月 28 日",
-   "price": "NT$ 97.00",
-   "discount": 10,
-   "platforms": [
-    "Win",
-    "Linux"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5587380/455341efaf2f2c13727121cc8e0363270599fd1a/header_tchinese.jpg?t=1795870656",
-   "genres": [
-    "獨立製作",
-    "角色扮演",
-    "策略"
-   ]
-  },
-  {
-   "name": "Plucked",
-   "id": "5594590",
-   "url": "https://store.steampowered.com/app/5594590/",
-   "capsule": "",
-   "released": "2026 年 11 月 28 日",
-   "price": "NT$ 131.00",
-   "discount": 25,
-   "platforms": [
-    "Win",
-    "Mac",
-    "Linux"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5594590/71d9db50d77206e942c1d3a2e95b1655c911c18a/header.jpg?t=1795879171",
-   "genres": [
-    "動作",
-    "休閒",
-    "獨立製作"
-   ]
-  },
-  {
-   "name": "Kawaii Kaiju: Beam!",
-   "id": "4795890",
-   "url": "https://store.steampowered.com/app/4795890/",
-   "capsule": "",
-   "released": "2026 年 11 月 28 日",
-   "price": "NT$ 86.00",
-   "discount": 20,
-   "platforms": [
-    "Win"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4795890/8bb9a1eaefb6daec34bd2103cbb6cb7ca4c97d2e/header_tchinese.jpg?t=1795858853",
-   "genres": [
-    "動作",
-    "冒險",
-    "休閒"
-   ]
-  },
-  {
-   "name": "妖談2：四聖迷蹤 DLC",
-   "id": "5356280",
-   "url": "https://store.steampowered.com/app/5356280/",
-   "capsule": "",
-   "released": "2026 年 11 月 28 日",
-   "price": "NT$ 60.00",
-   "discount": 15,
-   "platforms": [
-    "Win"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5356280/f6d1bbb85e27b8b464beee735212c2fd27c8989e/header.jpg?t=1795854660",
-   "genres": [
-    "影片製作"
-   ]
-  },
-  {
-   "name": "ScreenCam",
-   "id": "5505140",
-   "url": "https://store.steampowered.com/app/5505140/",
-   "capsule": "",
-   "released": "2026 年 11 月 28 日",
-   "price": "NT$ 253.00",
-   "discount": 15,
-   "platforms": [
-    "Win"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5505140/a00c245e95ca64e06f0632bfe3ef691c6eadc7fc/header_tchinese.jpg?t=1795861572",
-   "genres": [
-    "休閒",
-    "獨立製作",
-    "角色扮演"
-   ]
-  },
-  {
-   "name": "塔防山贼模拟器 - 主角穿越 Protagonist Pack",
-   "id": "5384970",
-   "url": "https://store.steampowered.com/app/5384970/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 97.00",
-   "discount": 10,
-   "platforms": [
-    "Win"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5384970/d73dbbe0f6903629034e2d3418e2ff557d1434c5/header_tchinese.jpg?t=1795848011",
-   "genres": [
-    "休閒",
-    "獨立製作"
-   ]
-  },
-  {
-   "name": "一發收工",
-   "id": "5344130",
-   "url": "https://store.steampowered.com/app/5344130/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 44.00",
-   "discount": 10,
-   "platforms": [
-    "Win"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5344130/da175c8376fc625623a1ff5fb271193fe9854d3d/header.jpg?t=1795844356",
-   "genres": [
-    "休閒",
-    "獨立製作",
-    "免費遊玩"
-   ]
-  },
-  {
-   "name": "和1000王子學中文",
-   "id": "4797640",
-   "url": "https://store.steampowered.com/app/4797640/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "",
-   "discount": 0,
-   "platforms": [
-    "Win"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4797640/ebb2168ad2d11a23c493f9871fd03c543d364e8b/header.jpg?t=1795836239",
-   "genres": [
-    "冒險",
-    "獨立製作"
-   ]
-  },
-  {
-   "name": "懦弱",
-   "id": "4797630",
-   "url": "https://store.steampowered.com/app/4797630/",
-   "capsule": "",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 76.00",
-   "discount": 0,
-   "platforms": [
-    "Win"
-   ],
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4797630/af6ff21f3ac64e148ec62752865809fba6098c07/header.jpg?t=1795836201",
-   "genres": [
-    "冒險",
-    "獨立製作"
    ]
   }
  ]
