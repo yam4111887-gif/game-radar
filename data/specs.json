@@ -1,189 +1,215 @@
 {
- "updated": "2026-11-30 05:10",
+ "updated": "2026-12-01 05:10",
  "source": "Steam appdetails API（台灣區・繁中）",
- "count": 12,
+ "count": 11,
  "specs": [
   {
-   "name": "Frontier Forge",
-   "id": "5220670",
-   "url": "https://store.steampowered.com/app/5220670/",
-   "released": "2026 年 11 月 29 日",
-   "price": "NT$ 203.00",
+   "name": "Overrafted!",
+   "id": "4558880",
+   "url": "https://store.steampowered.com/app/4558880/",
+   "released": "2026 年 11 月 30 日",
+   "price": "NT$ 131.00",
+   "discount": 30,
+   "minimum": [
+    "需要 64 位元的處理器及作業系統",
+    "作業系統: Windows 10",
+    "處理器: Intel Core i3-2100 or equivalent",
+    "記憶體: 4 GB 記憶體",
+    "顯示卡: Integrated graphics (Intel HD 4000+)",
+    "儲存空間: 1 GB 可用空間"
+   ],
+   "recommended": [
+    "需要 64 位元的處理器及作業系統",
+    "儲存空間: 1 GB 可用空間"
+   ]
+  },
+  {
+   "name": "姆明：瘋狂夏日 - 桌布",
+   "id": "5492810",
+   "url": "https://store.steampowered.com/app/5492810/",
+   "released": "2026 年 11 月 30 日",
+   "price": "",
+   "discount": 0,
+   "minimum": [
+    "作業系統: Windows 10 64-bit",
+    "處理器: Intel Core i3-2100 or equivalent",
+    "記憶體: 8 GB 記憶體",
+    "顯示卡: Intel HD Graphics 4000 or equivalent",
+    "DirectX: 版本：10",
+    "儲存空間: 500 MB 可用空間",
+    "音效卡: DirectX-compatible sound card",
+    "備註: 64-bit processor and operating system required"
+   ],
+   "recommended": []
+  },
+  {
+   "name": "智略三國志：改寫歷史",
+   "id": "3836940",
+   "url": "https://store.steampowered.com/app/3836940/",
+   "released": "2026 年 11 月 30 日",
+   "price": "NT$ 385.00",
    "discount": 10,
    "minimum": [
     "需要 64 位元的處理器及作業系統",
     "作業系統: Windows 10 64-bit",
-    "處理器: Intel i5 9th Gen, Ryzen 5 2000 Series",
+    "處理器: Intel® Core™ i5-4460, AMD FX™-6300, or better",
     "記憶體: 16 GB 記憶體",
-    "顯示卡: GTX 1660 or higher",
-    "DirectX: 版本：9.0c",
+    "顯示卡: NVIDIA GeForce GTX 1060 VRAM 6GB, AMD Radeon RX 5600 XT (Rev. 2.0) VRAM 6GB",
+    "DirectX: 版本：12",
     "網路: 寬頻網際網路連線",
-    "儲存空間: 40 GB 可用空間"
+    "儲存空間: 25 GB 可用空間"
    ],
    "recommended": [
     "需要 64 位元的處理器及作業系統",
-    "作業系統: Windows 10 64-bit",
-    "處理器: Intel i7 9th Gen, Ryzen 5 3000 Series",
+    "作業系統: Windows 11 64-bit",
+    "處理器: Intel® Core™ i7-3770, AMD FX™-9590, or better",
     "記憶體: 16 GB 記憶體",
-    "顯示卡: RTX 3060",
-    "DirectX: 版本：9.0c",
+    "顯示卡: NVIDIA GeForce RTX 3060 Ti VRAM 8GB, AMD Radeon RX 6700 XT VRAM 12GB",
+    "DirectX: 版本：12",
     "網路: 寬頻網際網路連線",
-    "儲存空間: 40 GB 可用空間"
+    "儲存空間: 25 GB 可用空間"
    ]
   },
   {
-   "name": "BE@RBRICK HEROES",
-   "id": "4416070",
-   "url": "https://store.steampowered.com/app/4416070/",
-   "released": "2026 年 11 月 29 日",
-   "price": "",
-   "discount": 0,
-   "minimum": [
-    "作業系統: Windows 10 or later.",
-    "處理器: Something that runs other indie games.",
-    "顯示卡: Nothing too crazy.",
-    "DirectX: 版本：11",
-    "儲存空間: 800 MB 可用空間"
-   ],
-   "recommended": []
-  },
-  {
-   "name": "空心·遺屍",
-   "id": "5601290",
-   "url": "https://store.steampowered.com/app/5601290/",
-   "released": "2026 年 11 月 29 日",
-   "price": "NT$ 73.00",
+   "name": "絳九洲",
+   "id": "4671460",
+   "url": "https://store.steampowered.com/app/4671460/",
+   "released": "2026 年 11 月 30 日",
+   "price": "NT$ 233.00",
    "discount": 15,
    "minimum": [
-    "需要 64 位元的處理器及作業系統",
-    "作業系統: Windows 10 (64-bit)",
-    "處理器: Intel Core i3 / AMD equivalent, 2.0 GHz dual-core",
-    "記憶體: 2 GB 記憶體",
-    "顯示卡: ntegrated graphics with OpenGL 3.3 support (Intel HD Graphics 4000 or better)",
-    "儲存空間: 500 MB 可用空間"
+    "作業系統 *: Windows 7 / 8 / 10 / 11 (64-bit)",
+    "處理器: Intel Core 2 Duo 2.0 GHz 或同等性能处理器",
+    "記憶體: 4 GB 記憶體",
+    "顯示卡:",
+    "DirectX: 版本：9.0c",
+    "儲存空間: 1 GB 可用空間",
+    "音效卡:"
    ],
    "recommended": [
-    "需要 64 位元的處理器及作業系統",
-    "作業系統: Windows 10 / 11 (64-bit)",
-    "處理器: Intel Core i5 / AMD Ryzen 3 or better",
-    "記憶體: 4 GB 記憶體",
-    "顯示卡: Any dedicated GPU with OpenGL 3.3 support",
-    "儲存空間: 500 MB 可用空間"
+    "作業系統:",
+    "處理器:",
+    "記憶體: 8 GB 記憶體",
+    "顯示卡:",
+    "DirectX: 版本：11",
+    "儲存空間: 1 MB 可用空間",
+    "音效卡:"
    ]
   },
   {
-   "name": "勇者喵傳說 - 第二章：晴信與最後一顆丸子",
-   "id": "5235560",
-   "url": "https://store.steampowered.com/app/5235560/",
-   "released": "2026 年 11 月 29 日",
-   "price": "NT$ 86.00",
-   "discount": 0,
+   "name": "李商隐：青袍玉珂传",
+   "id": "5485050",
+   "url": "https://store.steampowered.com/app/5485050/",
+   "released": "2026 年 11 月 30 日",
+   "price": "NT$ 180.00",
+   "discount": 33,
    "minimum": [
-    "作業系統: Windows 10/11",
-    "處理器: 2.4 GHz Quad Core 2.0 (or higher)",
-    "記憶體: 4 GB 記憶體",
-    "顯示卡: NVIDIA 1050 or equivalent",
-    "儲存空間: 2 GB 可用空間"
+    "需要 64 位元的處理器及作業系統",
+    "作業系統: Windows 10（64 位元）",
+    "處理器: 支援 SSE4.2 的 64 位處理器",
+    "顯示卡: 相容 Vulkan 的顯示卡",
+    "儲存空間: 2 GB 可用空間",
+    "備註: 線上合作模式需要網際網路連線，且必須有可連線的主機位址與連接埠。"
    ],
    "recommended": [
-    "作業系統: Windows 10/11",
-    "處理器: 2.4 GHz Quad Core 2.0 (or higher)",
-    "記憶體: 4 GB 記憶體",
-    "顯示卡: NVIDIA 1050 or equivalent",
-    "儲存空間: 2 GB 可用空間"
+    "需要 64 位元的處理器及作業系統"
    ]
   },
   {
-   "name": "Zombie Day Protocol",
-   "id": "2144410",
-   "url": "https://store.steampowered.com/app/2144410/",
-   "released": "2026 年 11 月 29 日",
-   "price": "NT$ 89.00",
+   "name": "穗吟鎮",
+   "id": "3600590",
+   "url": "https://store.steampowered.com/app/3600590/",
+   "released": "2026 年 11 月 30 日",
+   "price": "NT$ 138.00",
    "discount": 30,
    "minimum": [
     "需要 64 位元的處理器及作業系統",
-    "作業系統: Windows 10/11 - 64",
-    "處理器: Intel Core i5-8500 / AMD Ryzen 5 2600X",
+    "作業系統: Windows 10 64Bit",
+    "處理器: Intel i5-8400 / AMD Ryzen 5 2600",
     "記憶體: 8 GB 記憶體",
-    "顯示卡: GeForce GTX 1060 / Radeon RX 6500 XT",
-    "DirectX: 版本：12",
+    "顯示卡: NVIDIA GeForce GTX 1060 / AMD Radeon RX 580",
+    "DirectX: 版本：11",
     "網路: 寬頻網際網路連線",
-    "儲存空間: 1 GB 可用空間"
+    "儲存空間: 6 GB 可用空間"
    ],
    "recommended": [
     "需要 64 位元的處理器及作業系統",
-    "作業系統: Windows 10/11 - 64",
-    "處理器: Intel Core i5-11600K / AMD Ryzen 5 5600",
+    "作業系統: Windows 10 64Bit",
+    "處理器: Intel Core i5-10600 / AMD Ryzen 5 3600",
     "記憶體: 16 GB 記憶體",
-    "顯示卡: GeForce RTX 3060 / Radeon RX 6700XT",
-    "DirectX: 版本：12",
+    "顯示卡: NVIDIA RTX 2060 / AMD Radeon RX 5700",
+    "DirectX: 版本：11",
     "網路: 寬頻網際網路連線",
-    "儲存空間: 1 GB 可用空間"
+    "儲存空間: 8 GB 可用空間"
    ]
   },
   {
-   "name": "SimFootball",
-   "id": "5137580",
-   "url": "https://store.steampowered.com/app/5137580/",
-   "released": "2026 年 11 月 29 日",
-   "price": "NT$ 102.00",
-   "discount": 20,
+   "name": "The Last Squad",
+   "id": "3904080",
+   "url": "https://store.steampowered.com/app/3904080/",
+   "released": "2026 年 11 月 30 日",
+   "price": "NT$ 138.00",
+   "discount": 30,
    "minimum": [
-    "作業系統: win10",
-    "處理器: Intel Core 2DOU 2GHz",
-    "記憶體: 1 GB 記憶體",
-    "儲存空間: 1 GB 可用空間"
+    "需要 64 位元的處理器及作業系統",
+    "作業系統 *: Windows 7 (64bit)",
+    "處理器: Intel Core 2 Duo E5200",
+    "記憶體: 4 GB 記憶體",
+    "顯示卡: GeForce 9800GTX+ (1GB)"
    ],
-   "recommended": []
+   "recommended": [
+    "需要 64 位元的處理器及作業系統",
+    "作業系統: Windows 10 (64bit)",
+    "處理器: Intel Core i5",
+    "記憶體: 8 GB 記憶體",
+    "顯示卡: GeForce GTX 560"
+   ]
   },
   {
-   "name": "Esper Overload",
-   "id": "5564550",
-   "url": "https://store.steampowered.com/app/5564550/",
-   "released": "2026 年 11 月 29 日",
-   "price": "NT$ 28.00",
-   "discount": 42,
+   "name": "Fishing Tales: Neko's Journey",
+   "id": "5351010",
+   "url": "https://store.steampowered.com/app/5351010/",
+   "released": "2026 年 11 月 30 日",
+   "price": "NT$ 62.00",
+   "discount": 10,
    "minimum": [
     "需要 64 位元的處理器及作業系統",
     "作業系統: Windows 10 64-bit",
     "處理器: Dual-core 2.0 GHz",
     "記憶體: 4 GB 記憶體",
-    "顯示卡: OpenGL 3.3 compatible GPU (Intel HD 4000 or better)",
-    "網路: 寬頻網際網路連線",
-    "儲存空間: 500 MB 可用空間"
+    "顯示卡: GeForce GTX 660 / Radeon HD 7850 / Intel HD Graphics 520 or newer",
+    "備註: Requires a Vulkan 1.0 capable GPU"
    ],
    "recommended": [
     "需要 64 位元的處理器及作業系統"
    ]
   },
   {
-   "name": "Glacier Fishing",
-   "id": "5193770",
-   "url": "https://store.steampowered.com/app/5193770/",
-   "released": "2026 年 11 月 29 日",
-   "price": "NT$ 150.00",
-   "discount": 20,
+   "name": "MODERN CAPITAL",
+   "id": "4999730",
+   "url": "https://store.steampowered.com/app/4999730/",
+   "released": "2026 年 11 月 30 日",
+   "price": "NT$ 198.00",
+   "discount": 0,
    "minimum": [
     "需要 64 位元的處理器及作業系統",
-    "作業系統: Win10/11",
-    "處理器: Intel Core i5 或同等效能處理器",
+    "作業系統: Windows 10",
+    "處理器: Intel Core i3 or equivalent",
     "記憶體: 2 GB 記憶體",
-    "顯示卡: Intel HD Graphics 510 或同等效能顯示卡，需要支援 Vulkan 1.0 的顯示卡",
-    "DirectX: 版本：12",
-    "儲存空間: 1 GB 可用空間",
-    "音效卡: 有即可"
+    "顯示卡: 512MB VRAM",
+    "儲存空間: 2 GB 可用空間"
    ],
    "recommended": [
     "需要 64 位元的處理器及作業系統"
    ]
   },
   {
-   "name": "戀戀垂釣錄",
-   "id": "5634170",
-   "url": "https://store.steampowered.com/app/5634170/",
-   "released": "2026 年 11 月 29 日",
-   "price": "NT$ 102.00",
-   "discount": 20,
+   "name": "Fractured Rift: Incremental",
+   "id": "5667160",
+   "url": "https://store.steampowered.com/app/5667160/",
+   "released": "2026 年 11 月 30 日",
+   "price": "NT$ 135.00",
+   "discount": 15,
    "minimum": [
     "需要 64 位元的處理器及作業系統"
    ],
@@ -192,65 +218,33 @@
    ]
   },
   {
-   "name": "戀戀垂釣錄 - 高級裝飾支持包",
-   "id": "5583950",
-   "url": "https://store.steampowered.com/app/5583950/",
-   "released": "2026 年 11 月 29 日",
-   "price": "NT$ 38.00",
-   "discount": 21,
+   "name": "Skirmish Line - Supporter",
+   "id": "5522060",
+   "url": "https://store.steampowered.com/app/5522060/",
+   "released": "2026 年 11 月 30 日",
+   "price": "NT$ 108.00",
+   "discount": 0,
    "minimum": [
     "需要 64 位元的處理器及作業系統",
-    "作業系統: Windows 10 / Windows 11 (64-bit)",
-    "處理器: Intel Core i5-8400 / AMD Ryzen 5 2600",
-    "記憶體: 8 GB 記憶體",
-    "顯示卡: NVIDIA GeForce GTX 1660 SUPER (6 GB) / AMD Radeon RX 5600 XT (6 GB)",
-    "DirectX: 版本：11",
-    "儲存空間: 3 GB 可用空間",
-    "備註: Requires a dedicated GPU with DirectX 11 compute shader support. Crowd size and frame rate can be adjusted in Settings."
-   ],
-   "recommended": [
-    "需要 64 位元的處理器及作業系統"
-   ]
-  },
-  {
-   "name": "艾莉絲的放置日誌",
-   "id": "1577798",
-   "url": "https://store.steampowered.com/app/1577798/",
-   "released": "2026 年 11 月 29 日",
-   "price": "NT$ 142.00",
-   "discount": 10,
-   "minimum": [
-    "作業系統: Windows",
-    "處理器: Intel® Core 2 Duo",
-    "記憶體: 2 GB 記憶體",
-    "顯示卡: DirectX 9.0 Compatible",
-    "儲存空間: 50 MB 可用空間",
-    "音效卡: Generic Sound Device"
-   ],
-   "recommended": []
-  },
-  {
-   "name": "Pixel Puzzles Illustrations & Anime: Graffiti 2",
-   "id": "5513330",
-   "url": "https://store.steampowered.com/app/5513330/",
-   "released": "2026 年 11 月 29 日",
-   "price": "NT$ 156.00",
-   "discount": 25,
-   "minimum": [
-    "作業系統: Win 10,11",
-    "處理器: Intel Core i3-6100 / AMD Ryzen 3 1200",
+    "作業系統: Windows 10 64-bit",
+    "處理器: Intel Core i3-6100 / AMD FX-6300",
     "記憶體: 4 GB 記憶體",
-    "顯示卡: DirectX 11 compatible GPU with 1 GB VRAM (Intel HD Graphics 620 / NVIDIA GeForce GTX 750 Ti / AMD Radeon R7 260X)",
+    "顯示卡: Intel UHD 620 / GeForce GT 730 / Radeon R7 240 (DirectX 11)",
     "DirectX: 版本：11",
-    "儲存空間: 500 MB 可用空間"
+    "儲存空間: 1 GB 可用空間",
+    "音效卡: Any",
+    "備註: Broadband internet connection for online play. Gamepad optional."
    ],
    "recommended": [
-    "作業系統: Win 10,11",
+    "需要 64 位元的處理器及作業系統",
+    "作業系統: Windows 10 / 11 64-bit",
     "處理器: Intel Core i5-8400 / AMD Ryzen 5 2600",
     "記憶體: 8 GB 記憶體",
-    "顯示卡: NVIDIA GeForce GTX 1050 Ti / AMD Radeon RX 570 (2 GB VRAM)",
+    "顯示卡: GeForce GTX 1050 / Radeon RX 560",
     "DirectX: 版本：11",
-    "儲存空間: 500 MB 可用空間"
+    "儲存空間: 1 GB 可用空間",
+    "音效卡: Any",
+    "備註: Broadband internet connection for online play. Gamepad optional."
    ]
   }
  ]
