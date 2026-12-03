@@ -1,209 +1,73 @@
 {
- "updated": "2026-12-02 05:10",
+ "updated": "2026-12-03 05:10",
  "source": "Steam appdetails API（台灣區・繁中）",
- "count": 12,
+ "count": 10,
  "specs": [
   {
-   "name": "隱藏真探",
-   "id": "5207980",
-   "url": "https://store.steampowered.com/app/5207980/",
-   "released": "2026 年 12 月 1 日",
-   "price": "NT$ 276.00",
-   "discount": 25,
+   "name": "Anime Trivia Challenge",
+   "id": "5470510",
+   "url": "https://store.steampowered.com/app/5470510/",
+   "released": "2026 年 12 月 2 日",
+   "price": "NT$ 222.00",
+   "discount": 20,
    "minimum": [
-    "作業系統: Windows 10 64-bit",
-    "處理器: Intel Core i5 / AMD Ryzen 5",
-    "記憶體: 8 GB 記憶體",
-    "顯示卡: NVIDIA GeForce GTX 1070 / AMD Radeon RX 5700",
-    "DirectX: 版本：12",
+    "作業系統: Windows 10 (64-bit)",
+    "處理器: Intel Core i3-6100 / AMD Ryzen 3 1200",
+    "記憶體: 4 GB 記憶體",
+    "顯示卡: Vulkan 1.1–capable GPU, 1 GB VRAM (Intel UHD 620 / AMD Radeon Vega 8)",
     "網路: 寬頻網際網路連線",
-    "儲存空間: 5 GB 可用空間",
-    "備註: Please keep your graphics drivers up to date."
+    "儲存空間: 2 GB 可用空間",
+    "音效卡: N/A"
    ],
    "recommended": [
-    "作業系統: Windows 10 / 11 64-bit",
-    "處理器: Intel Core i5-10400 / AMD Ryzen 5 3600",
-    "記憶體: 16 GB 記憶體",
-    "顯示卡: NVIDIA GeForce RTX 3060 / AMD Radeon RX 6600 XT",
-    "DirectX: 版本：12",
+    "作業系統: Windows 11 (64-bit)",
+    "處理器: Intel Core i5-7400 / AMD Ryzen 5 1600",
+    "記憶體: 8 GB 記憶體",
+    "顯示卡: NVIDIA GTX 1050 / AMD RX 560, 2 GB VRAM",
     "網路: 寬頻網際網路連線",
-    "儲存空間: 5 GB 可用空間",
-    "備註: Please keep your graphics drivers up to date."
+    "儲存空間: 2 GB 可用空間",
+    "音效卡: N/A"
    ]
   },
   {
-   "name": "OUTLIER",
-   "id": "5463240",
-   "url": "https://store.steampowered.com/app/5463240/",
-   "released": "2026 年 12 月 1 日",
-   "price": "NT$ 97.00",
-   "discount": 39,
+   "name": "Town of Puzzles",
+   "id": "4996610",
+   "url": "https://store.steampowered.com/app/4996610/",
+   "released": "2026 年 12 月 2 日",
+   "price": "",
+   "discount": 0,
    "minimum": [
     "需要 64 位元的處理器及作業系統",
-    "作業系統: Windows 10 22H2 / Windows 11（64位元）",
-    "處理器: Intel Core i3-6100 / AMD Ryzen 3 1200",
-    "記憶體: 4 GB 記憶體",
-    "顯示卡: NVIDIA GeForce GTX 750 Ti (2 GB) / AMD Radeon R7 360 (2 GB)",
-    "DirectX: 版本：11",
+    "作業系統: Windows 10",
+    "記憶體: 8 GB 記憶體",
     "儲存空間: 2 GB 可用空間"
    ],
    "recommended": [
-    "需要 64 位元的處理器及作業系統",
-    "作業系統: Windows 10 22H2 / Windows 11（64位元）",
-    "處理器: Intel Core i5-7500 / AMD Ryzen 3 3100",
-    "顯示卡: NVIDIA GeForce GTX 1050 (2 GB) / AMD Radeon RX 560 (2 GB)"
-   ]
-  },
-  {
-   "name": "SuperReap",
-   "id": "4865380",
-   "url": "https://store.steampowered.com/app/4865380/",
-   "released": "2026 年 12 月 1 日",
-   "price": "NT$ 108.00",
-   "discount": 21,
-   "minimum": [
-    "需要 64 位元的處理器及作業系統",
-    "作業系統: Windows 10+",
-    "處理器: AMDFX-6300/3rdor4thgeni3",
-    "記憶體: 4 GB 記憶體",
-    "顯示卡: GTX660Ti/HD 7870",
-    "儲存空間: 350 MB 可用空間"
-   ],
-   "recommended": [
-    "需要 64 位元的處理器及作業系統",
-    "作業系統: Windows 10+",
-    "處理器: Nvidia GeForce GTX 950",
-    "記憶體: 8 GB 記憶體",
-    "顯示卡: Nvidia GeForce GTX 950",
-    "儲存空間: 350 MB 可用空間"
-   ]
-  },
-  {
-   "name": "Monster Cruncher",
-   "id": "4704590",
-   "url": "https://store.steampowered.com/app/4704590/",
-   "released": "2026 年 12 月 1 日",
-   "price": "NT$ 102.00",
-   "discount": 20,
-   "minimum": [
-    "需要 64 位元的處理器及作業系統",
-    "作業系統: Windows 10, 64-bit",
-    "處理器: Intel Core i3",
-    "記憶體: 4 GB 記憶體",
-    "顯示卡: 1GB VRAM",
-    "儲存空間: 3 GB 可用空間"
-   ],
-   "recommended": [
-    "需要 64 位元的處理器及作業系統",
-    "作業系統: Windows 10, 64-bit",
-    "處理器: Intel Core i7",
-    "記憶體: 8 GB 記憶體",
-    "顯示卡: 4GB VRAM",
-    "儲存空間: 3 MB 可用空間"
-   ]
-  },
-  {
-   "name": "偃月之日: 天狗",
-   "id": "5331770",
-   "url": "https://store.steampowered.com/app/5331770/",
-   "released": "2026 年 12 月 1 日",
-   "price": "NT$ 108.00",
-   "discount": 21,
-   "minimum": [
-    "作業系統: Windows 10 / 11 (64-bit)",
-    "處理器: Intel Core i3-6100 or AMD Ryzen 3 1200",
-    "記憶體: 2 GB 記憶體",
-    "顯示卡: Intel HD Graphics 530 or equivalent, with OpenGL 3.3 support",
-    "網路: 寬頻網際網路連線",
-    "儲存空間: 500 MB 可用空間",
-    "VR 支援: 不支持",
-    "備註: Requires a 64-bit processor and operating system. Internet connection required for online multiplayer only."
-   ],
-   "recommended": [
-    "作業系統: Windows 10 / 11 (64-bit)",
-    "處理器: Intel Core i5-8400 or AMD Ryzen 5 2600",
-    "記憶體: 4 GB 記憶體",
-    "顯示卡: Intel HD Graphics 530 or equivalent, with OpenGL 3.3 support",
-    "網路: 寬頻網際網路連線",
-    "儲存空間: 500 MB 可用空間",
-    "備註: Requires a 64-bit processor and operating system. Internet connection required for online multiplayer only."
-   ]
-  },
-  {
-   "name": "Bot Jump",
-   "id": "3691230",
-   "url": "https://store.steampowered.com/app/3691230/",
-   "released": "2026 年 12 月 1 日",
-   "price": "NT$ 68.00",
-   "discount": 21,
-   "minimum": [
-    "需要 64 位元的處理器及作業系統",
-    "作業系統 *: Windows 7+",
-    "處理器: Intel Core i5-6600K, AMD Ryzen 5 1600",
-    "記憶體: 4 GB 記憶體",
-    "顯示卡: NVIDIA GeForce GTX 1050, AMD Radeon RX 460",
-    "儲存空間: 1 GB 可用空間"
-   ],
-   "recommended": [
     "需要 64 位元的處理器及作業系統"
    ]
   },
   {
-   "name": "Precious Feather",
-   "id": "4833960",
-   "url": "https://store.steampowered.com/app/4833960/",
-   "released": "2026 年 12 月 1 日",
-   "price": "NT$ 97.00",
+   "name": "SEVEN DAYS 未知的密室生活",
+   "id": "4795340",
+   "url": "https://store.steampowered.com/app/4795340/",
+   "released": "2026 年 12 月 2 日",
+   "price": "NT$ 224.00",
    "discount": 10,
    "minimum": [
     "需要 64 位元的處理器及作業系統",
-    "作業系統: Win10",
-    "處理器: Intel Core i5-8400",
-    "記憶體: 8 MB 記憶體",
-    "顯示卡: GTX 1060",
-    "DirectX: 版本：12",
-    "儲存空間: 5 GB 可用空間"
+    "作業系統: Windows 10/11 (64-bit)"
    ],
    "recommended": [
     "需要 64 位元的處理器及作業系統"
    ]
   },
   {
-   "name": "萌貓突圍",
-   "id": "5387900",
-   "url": "https://store.steampowered.com/app/5387900/",
-   "released": "2026 年 12 月 1 日",
-   "price": "NT$ 138.00",
-   "discount": 30,
-   "minimum": [
-    "儲存空間: 1 GB 可用空間",
-    "儲存空間（高音質音訊）: 額外 2GB 可用空間"
-   ],
-   "recommended": []
-  },
-  {
-   "name": "Asterika: Phantom Rose Refrain 原聲音樂集",
-   "id": "5238790",
-   "url": "https://store.steampowered.com/app/5238790/",
-   "released": "2026 年 12 月 1 日",
-   "price": "NT$ 158.00",
-   "discount": 0,
-   "minimum": [
-    "作業系統: 7",
-    "處理器: 1.6 GHz 處理器",
-    "顯示卡: 整合式顯示晶片（Intel HD Graphics 或同等效能）",
-    "儲存空間: 100 MB 可用空間",
-    "音效卡: 任意"
-   ],
-   "recommended": []
-  },
-  {
-   "name": "Everlasting Curse",
-   "id": "5652020",
-   "url": "https://store.steampowered.com/app/5652020/",
-   "released": "2026 年 12 月 1 日",
-   "price": "NT$ 108.00",
-   "discount": 0,
+   "name": "You Said I Could Nap After This",
+   "id": "5521160",
+   "url": "https://store.steampowered.com/app/5521160/",
+   "released": "2026 年 12 月 2 日",
+   "price": "NT$ 38.00",
+   "discount": 21,
    "minimum": [
     "需要 64 位元的處理器及作業系統"
    ],
@@ -212,40 +76,113 @@
    ]
   },
   {
-   "name": "Idle Reef - Guides",
-   "id": "5649020",
-   "url": "https://store.steampowered.com/app/5649020/",
-   "released": "2026 年 12 月 1 日",
-   "price": "NT$ 24.00",
-   "discount": 0,
+   "name": "DJMAX RESPECT V - CLEAR PASS : S21 CLEAR POINT BOOSTER",
+   "id": "5521150",
+   "url": "https://store.steampowered.com/app/5521150/",
+   "released": "2026 年 12 月 2 日",
+   "price": "NT$ 169.00",
+   "discount": 10,
+   "minimum": [
+    "需要 64 位元的處理器及作業系統"
+   ],
+   "recommended": [
+    "需要 64 位元的處理器及作業系統"
+   ]
+  },
+  {
+   "name": "DJMAX RESPECT V - CLEAR PASS : S21 PREMIUM TICKET",
+   "id": "5665770",
+   "url": "https://store.steampowered.com/app/5665770/",
+   "released": "2026 年 12 月 2 日",
+   "price": "NT$ 241.00",
+   "discount": 10,
    "minimum": [
     "需要 64 位元的處理器及作業系統",
-    "作業系統: Windows 10 64bit",
-    "處理器: Dual Core 2.0 GHz",
-    "記憶體: 1 GB 記憶體",
-    "顯示卡: Integrated Graphics",
-    "DirectX: 版本：11",
-    "網路: 寬頻網際網路連線",
-    "儲存空間: 500 MB 可用空間",
-    "音效卡: DirectX compatible sound card",
-    "備註: Windows only. Nesting works in Full Screen view with desktop icons shown."
+    "作業系統: Windows 10 64 bit",
+    "處理器: Core i3-4370",
+    "顯示卡: GeForce GT 730"
    ],
    "recommended": [
-    "需要 64 位元的處理器及作業系統"
+    "需要 64 位元的處理器及作業系統",
+    "作業系統: Windows 10 64 bit",
+    "處理器: Core i5-4430",
+    "音效卡: DirectX compatible"
    ]
   },
   {
-   "name": "Idle Reef - Nesting",
-   "id": "5649010",
-   "url": "https://store.steampowered.com/app/5649010/",
-   "released": "2026 年 12 月 1 日",
-   "price": "NT$ 24.00",
+   "name": "3on3 FreeStyle - 10th Anniversary Memory Pack",
+   "id": "5470780",
+   "url": "https://store.steampowered.com/app/5470780/",
+   "released": "2026 年 12 月 2 日",
+   "price": "",
+   "discount": 0,
+   "minimum": [
+    "作業系統: Windows 10 or later (64-bit)",
+    "處理器: 2.50 GHz",
+    "記憶體: 2 GB 記憶體",
+    "顯示卡: Intel HD Graphics 4400",
+    "儲存空間: 2 GB 可用空間"
+   ],
+   "recommended": []
+  },
+  {
+   "name": "Mystery Blocks: Polyomino Puzzle",
+   "id": "4842820",
+   "url": "https://store.steampowered.com/app/4842820/",
+   "released": "2026 年 12 月 2 日",
+   "price": "NT$ 14.00",
+   "discount": 42,
+   "minimum": [
+    "需要 64 位元的處理器及作業系統",
+    "作業系統: Windows 10",
+    "處理器: intel core i3",
+    "記憶體: 1 GB 記憶體",
+    "儲存空間: 4 GB 可用空間"
+   ],
+   "recommended": [
+    "需要 64 位元的處理器及作業系統",
+    "作業系統: Windows 11",
+    "處理器: intel core i5",
+    "記憶體: 4 GB 記憶體",
+    "儲存空間: 4 GB 可用空間"
+   ]
+  },
+  {
+   "name": "碧藍幻想Relink 無盡黃昏 角色造型「席耶提」",
+   "id": "5658480",
+   "url": "https://store.steampowered.com/app/5658480/",
+   "released": "2026 年 12 月 2 日",
+   "price": "NT$ 120.00",
    "discount": 0,
    "minimum": [
     "需要 64 位元的處理器及作業系統"
    ],
    "recommended": [
     "需要 64 位元的處理器及作業系統"
+   ]
+  },
+  {
+   "name": "Wretch: Divine Ascent-週年豪華造型包",
+   "id": "5198040",
+   "url": "https://store.steampowered.com/app/5198040/",
+   "released": "2026 年 12 月 2 日",
+   "price": "NT$ 134.00",
+   "discount": 15,
+   "minimum": [
+    "作業系統: Windows 10",
+    "處理器: Intel Core i3-6100 / AMD Ryzen 3 1200",
+    "記憶體: 4 GB 記憶體",
+    "顯示卡: Intel HD Graphics 620",
+    "DirectX: 版本：11",
+    "儲存空間: 1 GB 可用空間"
+   ],
+   "recommended": [
+    "作業系統: Windows 10 / 11",
+    "處理器: Intel Core i5-8400 / AMD Ryzen 5 2600",
+    "記憶體: 8 GB 記憶體",
+    "顯示卡: NVIDIA GTX 1050 / AMD RX 560",
+    "DirectX: 版本：11",
+    "儲存空間: 1 GB 可用空間"
    ]
   }
  ]
