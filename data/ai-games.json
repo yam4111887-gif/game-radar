@@ -1,14 +1,232 @@
 {
- "updated": "2026-12-03 05:10",
+ "updated": "2026-12-04 05:11",
  "source": "Steam 商店搜尋（AI 標籤 tag 7926・依上架日排序）",
- "count": 47,
+ "count": 48,
  "stats": {
-  "total": 47,
+  "total": 48,
   "free": 0,
-  "coop": 7,
-  "demo": 7
+  "coop": 8,
+  "demo": 8
  },
  "games": [
+  {
+   "name": "失真唱片店：Lofi 專注時光 Demo",
+   "id": "5379360",
+   "demo": true,
+   "url": "https://store.steampowered.com/app/5379360/",
+   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5294970/d2509cb09314f5fe2ed1cac1b65797e6f07c1548/capsule_231x87_tchinese.jpg?t=1796355612",
+   "released": "2026 年 12 月 3 日",
+   "price": "",
+   "free": false,
+   "discount": 0,
+   "platforms": [
+    "Win"
+   ],
+   "genres": [
+    "冒險",
+    "模擬"
+   ],
+   "coop": true,
+   "single": false,
+   "multi": false
+  },
+  {
+   "name": "Auriga",
+   "id": "5476940",
+   "demo": false,
+   "url": "https://store.steampowered.com/app/5476940/",
+   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5379360/655595dd220fa145bcb013b3679f44bc5d080047/capsule_231x87.jpg?t=1796354620",
+   "released": "2026 年 12 月 3 日",
+   "price": "NT$ 278.00",
+   "free": false,
+   "discount": 0,
+   "platforms": [
+    "Win",
+    "Linux"
+   ],
+   "genres": [
+    "冒險",
+    "角色扮演",
+    "模擬"
+   ],
+   "coop": false,
+   "single": false,
+   "multi": false
+  },
+  {
+   "name": "前任死亡遊戲",
+   "id": "5491610",
+   "demo": false,
+   "url": "https://store.steampowered.com/app/5491610/",
+   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5476940/4b593ae64f723d547adb881f95f80515555b0bcc/capsule_231x87.jpg?t=1796349575",
+   "released": "2026 年 12 月 3 日",
+   "price": "",
+   "free": false,
+   "discount": 0,
+   "platforms": [
+    "Win"
+   ],
+   "genres": [
+    "休閒",
+    "模擬"
+   ],
+   "coop": true,
+   "single": false,
+   "multi": false
+  },
+  {
+   "name": "Cat Chaos: Tidy Up!",
+   "id": "4302810",
+   "demo": false,
+   "url": "https://store.steampowered.com/app/4302810/",
+   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5491610/1b4ba3497ad52f62855afd9c4b04afb9a521f2b8/capsule_231x87.jpg?t=1796345309",
+   "released": "2026 年 12 月 3 日",
+   "price": "NT$ 86.00",
+   "free": false,
+   "discount": 20,
+   "platforms": [
+    "Win"
+   ],
+   "genres": [
+    "冒險",
+    "休閒",
+    "搶先體驗"
+   ],
+   "coop": false,
+   "single": false,
+   "multi": false
+  },
+  {
+   "name": "DreamForge",
+   "id": "5055450",
+   "demo": false,
+   "url": "https://store.steampowered.com/app/5055450/",
+   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4302810/2eb13bd164f109db064bf01036e74c24222790bc/capsule_231x87.jpg?t=1796329276",
+   "released": "2026 年 12 月 3 日",
+   "price": "NT$ 254.00",
+   "free": false,
+   "discount": 20,
+   "platforms": [
+    "Win"
+   ],
+   "genres": [
+    "競速",
+    "工具",
+    "搶先體驗"
+   ],
+   "coop": false,
+   "single": false,
+   "multi": false
+  },
+  {
+   "name": "PITWALL ONE",
+   "id": "5510630",
+   "demo": false,
+   "url": "https://store.steampowered.com/app/5510630/",
+   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5055450/de72f877051a9d5fd445fe56a25d9f84271cfc4e/capsule_231x87.jpg?t=1796320838",
+   "released": "2026 年 12 月 3 日",
+   "price": "NT$ 342.00",
+   "free": false,
+   "discount": 20,
+   "platforms": [
+    "Win"
+   ],
+   "genres": [
+    "動作",
+    "休閒",
+    "獨立製作"
+   ],
+   "coop": false,
+   "single": false,
+   "multi": false
+  },
+  {
+   "name": "Clanker Town",
+   "id": "5459210",
+   "demo": false,
+   "url": "https://store.steampowered.com/app/5459210/",
+   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5510630/8bbd4fe6c30d54ec0a22e4ecb501bd2c08a2b4e5/capsule_231x87.jpg?t=1796319204",
+   "released": "2026 年 12 月 3 日",
+   "price": "NT$ 91.00",
+   "free": false,
+   "discount": 16,
+   "platforms": [
+    "Win"
+   ],
+   "genres": [
+    "休閒",
+    "獨立製作",
+    "模擬"
+   ],
+   "coop": true,
+   "single": false,
+   "multi": false
+  },
+  {
+   "name": "True Curling",
+   "id": "4725700",
+   "demo": false,
+   "url": "https://store.steampowered.com/app/4725700/",
+   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5459210/4bef58d462b77f2f3f4fb4eb1153f512033fdfcf/capsule_231x87.jpg?t=1796313941",
+   "released": "2026 年 12 月 3 日",
+   "price": "NT$ 158.00",
+   "free": false,
+   "discount": 0,
+   "platforms": [
+    "Win",
+    "Mac"
+   ],
+   "genres": [
+    "獨立製作"
+   ],
+   "coop": false,
+   "single": false,
+   "multi": false
+  },
+  {
+   "name": "Midnight Scour",
+   "id": "4873720",
+   "demo": false,
+   "url": "https://store.steampowered.com/app/4873720/",
+   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4725700/833f24c4c751a85c9d67d75670d1041840a353ea/capsule_231x87.jpg?t=1796275750",
+   "released": "2026 年 12 月 2 日",
+   "price": "NT$ 136.00",
+   "free": false,
+   "discount": 0,
+   "platforms": [
+    "Win"
+   ],
+   "genres": [
+    "動作",
+    "休閒",
+    "免費遊玩"
+   ],
+   "coop": false,
+   "single": false,
+   "multi": false
+  },
+  {
+   "name": "Void Ripple",
+   "id": "5586090",
+   "demo": false,
+   "url": "https://store.steampowered.com/app/5586090/",
+   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4873720/cd7bdbb805a3e5c91ab57d1b9fa11584941a969f/capsule_231x87.jpg?t=1796273197",
+   "released": "2026 年 12 月 2 日",
+   "price": "",
+   "free": false,
+   "discount": 0,
+   "platforms": [
+    "Win"
+   ],
+   "genres": [
+    "冒險",
+    "休閒",
+    "獨立製作"
+   ],
+   "coop": false,
+   "single": false,
+   "multi": false
+  },
   {
    "name": "Forget Me Notes Demo",
    "id": "5607830",
@@ -187,9 +405,9 @@
   },
   {
    "name": "Sam, We Talked About This",
-   "id": "5104790",
+   "id": "5112300",
    "demo": false,
-   "url": "https://store.steampowered.com/app/5104790/",
+   "url": "https://store.steampowered.com/app/5112300/",
    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5145340/cee601485a98777d0370a526170c298be5527bfb/capsule_231x87.jpg?t=1796221433",
    "released": "2026 年 12 月 2 日",
    "price": "NT$ 51.00",
@@ -198,6 +416,28 @@
    "platforms": [
     "Win",
     "Mac"
+   ],
+   "genres": [
+    "休閒",
+    "獨立製作",
+    "模擬"
+   ],
+   "coop": false,
+   "single": false,
+   "multi": false
+  },
+  {
+   "name": "Football Star Life ! 26/27",
+   "id": "5104790",
+   "demo": false,
+   "url": "https://store.steampowered.com/app/5104790/",
+   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5112300/3a3d6406fa944d893e5c7e018ff210865b0fd07a/capsule_231x87.jpg?t=1796214479",
+   "released": "2026 年 12 月 2 日",
+   "price": "NT$ 118.00",
+   "free": false,
+   "discount": 25,
+   "platforms": [
+    "Win"
    ],
    "genres": [
     "休閒",
@@ -439,10 +679,7 @@
     "Win",
     "Mac"
    ],
-   "genres": [
-    "休閒",
-    "獨立製作"
-   ],
+   "genres": [],
    "coop": false,
    "single": false,
    "multi": false
@@ -460,10 +697,7 @@
    "platforms": [
     "Win"
    ],
-   "genres": [
-    "動作",
-    "獨立製作"
-   ],
+   "genres": [],
    "coop": false,
    "single": false,
    "multi": false
@@ -473,7 +707,7 @@
    "id": "4961310",
    "demo": false,
    "url": "https://store.steampowered.com/app/4961310/",
-   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3856480/0d45f562a747cfc049830ae02a7e31875c9b405d/capsule_231x87.jpg?t=1796090115",
+   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3856480/0d45f562a747cfc049830ae02a7e31875c9b405d/capsule_231x87.jpg?t=1796321353",
    "released": "2026 年 11 月 30 日",
    "price": "NT$ 122.00",
    "free": false,
@@ -481,18 +715,16 @@
    "platforms": [
     "Win"
    ],
-   "genres": [
-    "策略"
-   ],
+   "genres": [],
    "coop": false,
    "single": false,
    "multi": false
   },
   {
    "name": "Terrahold",
-   "id": "3513130",
+   "id": "2668000",
    "demo": false,
-   "url": "https://store.steampowered.com/app/3513130/",
+   "url": "https://store.steampowered.com/app/2668000/",
    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4961310/97d532f3247696a11f0fc9c23cb3708502f59b4f/capsule_231x87.jpg?t=1796061664",
    "released": "2026 年 11 月 30 日",
    "price": "NT$ 115.00",
@@ -501,20 +733,34 @@
    "platforms": [
     "Win"
    ],
-   "genres": [
-    "冒險",
-    "休閒",
-    "獨立製作"
+   "genres": [],
+   "coop": false,
+   "single": false,
+   "multi": false
+  },
+  {
+   "name": "Wizdom Academy",
+   "id": "3513130",
+   "demo": false,
+   "url": "https://store.steampowered.com/app/3513130/",
+   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668000/e61b73ec6f1536b38143b53b84c6681424fe659e/capsule_231x87.jpg?t=1794920615",
+   "released": "2026 年 11 月 30 日",
+   "price": "NT$ 349.00",
+   "free": false,
+   "discount": 0,
+   "platforms": [
+    "Win"
    ],
+   "genres": [],
    "coop": false,
    "single": false,
    "multi": false
   },
   {
    "name": "Infinilearn Math Game",
-   "id": "5312460",
+   "id": "5129200",
    "demo": false,
-   "url": "https://store.steampowered.com/app/5312460/",
+   "url": "https://store.steampowered.com/app/5129200/",
    "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513130/29b2dd3fc393f581e6b33331ae8a0b51cba85586/capsule_231x87.jpg?t=1796055710",
    "released": "2026 年 11 月 30 日",
    "price": "",
@@ -523,11 +769,26 @@
    "platforms": [
     "Win"
    ],
-   "genres": [
-    "冒險",
-    "獨立製作",
-    "角色扮演"
+   "genres": [],
+   "coop": false,
+   "single": false,
+   "multi": false
+  },
+  {
+   "name": "President FC: Football Club Owner",
+   "id": "5312460",
+   "demo": false,
+   "url": "https://store.steampowered.com/app/5312460/",
+   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5129200/dda4c3d47ab55b87cf900780af4136b4f56257c0/capsule_231x87.jpg?t=1796355068",
+   "released": "2026 年 11 月 30 日",
+   "price": "NT$ 270.00",
+   "free": false,
+   "discount": 15,
+   "platforms": [
+    "Win",
+    "Mac"
    ],
+   "genres": [],
    "coop": false,
    "single": false,
    "multi": false
@@ -545,11 +806,7 @@
    "platforms": [
     "Win"
    ],
-   "genres": [
-    "休閒",
-    "獨立製作",
-    "策略"
-   ],
+   "genres": [],
    "coop": false,
    "single": false,
    "multi": false
@@ -568,11 +825,7 @@
     "Win",
     "Mac"
    ],
-   "genres": [
-    "獨立製作",
-    "模擬",
-    "策略"
-   ],
+   "genres": [],
    "coop": false,
    "single": false,
    "multi": false
@@ -590,12 +843,8 @@
    "platforms": [
     "Win"
    ],
-   "genres": [
-    "模擬",
-    "運動",
-    "策略"
-   ],
-   "coop": true,
+   "genres": [],
+   "coop": false,
    "single": false,
    "multi": false
   },
@@ -632,12 +881,8 @@
     "Mac",
     "Linux"
    ],
-   "genres": [
-    "休閒",
-    "獨立製作",
-    "模擬"
-   ],
-   "coop": true,
+   "genres": [],
+   "coop": false,
    "single": false,
    "multi": false
   },
@@ -655,10 +900,7 @@
     "Win",
     "Mac"
    ],
-   "genres": [
-    "冒險",
-    "獨立製作"
-   ],
+   "genres": [],
    "coop": false,
    "single": false,
    "multi": false
@@ -688,7 +930,7 @@
    "id": "1622500",
    "demo": false,
    "url": "https://store.steampowered.com/app/1622500/",
-   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5534530/e2986a03397f7ad79db15efd246913f7af0dd709/capsule_231x87.jpg?t=1796271522",
+   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5534530/e2986a03397f7ad79db15efd246913f7af0dd709/capsule_231x87.jpg?t=1796284132",
    "released": "2026 年 11 月 28 日",
    "price": "NT$ 208.00",
    "free": false,
@@ -749,227 +991,6 @@
    "discount": 0,
    "platforms": [
     "Win"
-   ],
-   "genres": [],
-   "coop": false,
-   "single": false,
-   "multi": false
-  },
-  {
-   "name": "Campaign Forge",
-   "id": "4861430",
-   "demo": false,
-   "url": "https://store.steampowered.com/app/4861430/",
-   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4918080/df934f53cf84633f01a46c2c4cda1b7990a40f1b/capsule_231x87.jpg?t=1795849717",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 313.00",
-   "free": false,
-   "discount": 10,
-   "platforms": [
-    "Win"
-   ],
-   "genres": [],
-   "coop": false,
-   "single": false,
-   "multi": false
-  },
-  {
-   "name": "LLM Tycoon",
-   "id": "5164110",
-   "demo": false,
-   "url": "https://store.steampowered.com/app/5164110/",
-   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4861430/614efdefaec1fb53307f4e885c4842866db31e9d/capsule_231x87.jpg?t=1795791615",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 157.00",
-   "free": false,
-   "discount": 10,
-   "platforms": [
-    "Win",
-    "Mac"
-   ],
-   "genres": [],
-   "coop": false,
-   "single": false,
-   "multi": false
-  },
-  {
-   "name": "Bio Inc. Total Defense",
-   "id": "2431590",
-   "demo": false,
-   "url": "https://store.steampowered.com/app/2431590/",
-   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164110/e28e6f85bffa6748d79d106e7db13690bddbf2cd/capsule_231x87.jpg?t=1795789706",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 142.00",
-   "free": false,
-   "discount": 67,
-   "platforms": [
-    "Win"
-   ],
-   "genres": [],
-   "coop": false,
-   "single": false,
-   "multi": false
-  },
-  {
-   "name": "Starship Crafter",
-   "id": "5151540",
-   "demo": false,
-   "url": "https://store.steampowered.com/app/5151540/",
-   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2431590/c0da2d904095aef77088556d9e236e900c8c076f/capsule_231x87.jpg?t=1795789986",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 236.00",
-   "free": false,
-   "discount": 15,
-   "platforms": [
-    "Win"
-   ],
-   "genres": [],
-   "coop": false,
-   "single": false,
-   "multi": false
-  },
-  {
-   "name": "天衡：放逐少女",
-   "id": "5393140",
-   "demo": false,
-   "url": "https://store.steampowered.com/app/5393140/",
-   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151540/d0dd13dfa8d1918fcd875b455ab03753ad636f6d/capsule_231x87.jpg?t=1796043162",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 196.00",
-   "free": false,
-   "discount": 10,
-   "platforms": [
-    "Win"
-   ],
-   "genres": [],
-   "coop": false,
-   "single": false,
-   "multi": false
-  },
-  {
-   "name": "2D Hates 3D",
-   "id": "4613550",
-   "demo": false,
-   "url": "https://store.steampowered.com/app/4613550/",
-   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5393140/ad7e18f8c14d8ef5a06c26cacff99f05207c67b9/capsule_231x87.jpg?t=1795769367",
-   "released": "2026 年 11 月 27 日",
-   "price": "NT$ 38.00",
-   "free": false,
-   "discount": 21,
-   "platforms": [
-    "Win"
-   ],
-   "genres": [],
-   "coop": false,
-   "single": false,
-   "multi": false
-  },
-  {
-   "name": "冥界村",
-   "id": "4537400",
-   "demo": false,
-   "url": "https://store.steampowered.com/app/4537400/",
-   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4613550/9a7edca4b1a2352394f53504d02b09d85761432d/capsule_231x87.jpg?t=1795763540",
-   "released": "2026 年 11 月 26 日",
-   "price": "NT$ 194.00",
-   "free": false,
-   "discount": 10,
-   "platforms": [
-    "Win"
-   ],
-   "genres": [],
-   "coop": false,
-   "single": false,
-   "multi": false
-  },
-  {
-   "name": "Paper2Galgame",
-   "id": "5649720",
-   "demo": false,
-   "url": "https://store.steampowered.com/app/5649720/",
-   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4537400/e45a754cd1a00a94d385247aeee469062a0f8c42/capsule_231x87.jpg?t=1795738944",
-   "released": "2026 年 11 月 26 日",
-   "price": "NT$ 136.00",
-   "free": false,
-   "discount": 0,
-   "platforms": [
-    "Win",
-    "Mac",
-    "Linux"
-   ],
-   "genres": [],
-   "coop": false,
-   "single": false,
-   "multi": false
-  },
-  {
-   "name": "Another Map Simulator",
-   "id": "5015050",
-   "demo": false,
-   "url": "https://store.steampowered.com/app/5015050/",
-   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4424970/261f3db37b6ee7a1053c53b1394bd68f4ceac032/capsule_231x87.jpg?t=1795712288",
-   "released": "2026 年 11 月 26 日",
-   "price": "NT$ 91.00",
-   "free": false,
-   "discount": 11,
-   "platforms": [
-    "Win"
-   ],
-   "genres": [],
-   "coop": false,
-   "single": false,
-   "multi": false
-  },
-  {
-   "name": "Apocalypticlick",
-   "id": "5529210",
-   "demo": false,
-   "url": "https://store.steampowered.com/app/5529210/",
-   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015050/0c32a02fcbd0a1def0215150ed00b02fa3366874/capsule_231x87.jpg?t=1795706261",
-   "released": "2026 年 11 月 26 日",
-   "price": "",
-   "free": false,
-   "discount": 0,
-   "platforms": [
-    "Win",
-    "Linux"
-   ],
-   "genres": [],
-   "coop": false,
-   "single": false,
-   "multi": false
-  },
-  {
-   "name": "Auto Mechanic Tidy Up",
-   "id": "4667460",
-   "demo": false,
-   "url": "https://store.steampowered.com/app/4667460/",
-   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5529210/373a0393b08b9e900bfc21081774549d097e8a85/capsule_231x87.jpg?t=1795701176",
-   "released": "2026 年 11 月 26 日",
-   "price": "NT$ 86.00",
-   "free": false,
-   "discount": 20,
-   "platforms": [
-    "Win"
-   ],
-   "genres": [],
-   "coop": false,
-   "single": false,
-   "multi": false
-  },
-  {
-   "name": "汪里个狼 Wolf in Woof",
-   "id": "4986050",
-   "demo": false,
-   "url": "https://store.steampowered.com/app/4986050/",
-   "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4667460/ada0d846d0b82bbf3d502de52ad5ae136a92f18a/capsule_231x87.jpg?t=1795687198",
-   "released": "2026 年 11 月 26 日",
-   "price": "NT$ 230.00",
-   "free": false,
-   "discount": 20,
-   "platforms": [
-    "Win",
-    "Mac"
    ],
    "genres": [],
    "coop": false,
