@@ -1,246 +1,201 @@
 {
- "updated": "2026-12-04 05:10",
+ "updated": "2026-12-05 05:10",
  "source": "Steam appdetails API（台灣區・繁中）",
  "count": 10,
  "specs": [
   {
-   "name": "地下賭場 試用版",
-   "id": "5281350",
-   "url": "https://store.steampowered.com/app/5281350/",
-   "released": "2026 年 12 月 3 日",
-   "price": "",
-   "discount": 0,
+   "name": "重返校园2：首富上学 - 完整剧情篇",
+   "id": "4676660",
+   "url": "https://store.steampowered.com/app/4676660/",
+   "released": "2026 年 12 月 4 日",
+   "price": "NT$ 118.00",
+   "discount": 40,
    "minimum": [
-    "需要 64 位元的處理器及作業系統",
-    "作業系統: Windows 10 64-bit",
-    "處理器: Intel Core i3-6100 / AMD FX-6300",
-    "記憶體: 4 GB 記憶體",
-    "顯示卡: Integrated Graphics (Intel HD 530 / AMD Radeon R7)",
-    "DirectX: 版本：11",
-    "儲存空間: 3 GB 可用空間",
-    "音效卡: DirectX Compatible Sound Card"
-   ],
-   "recommended": [
-    "需要 64 位元的處理器及作業系統"
-   ]
-  },
-  {
-   "name": "无常三国：乱世幸存者",
-   "id": "5602530",
-   "url": "https://store.steampowered.com/app/5602530/",
-   "released": "2026 年 12 月 3 日",
-   "price": "NT$ 198.00",
-   "discount": 0,
-   "minimum": [
-    "作業系統: Windows 10 64bit",
-    "處理器: 2.50GHz",
-    "記憶體: 4 GB 記憶體",
-    "顯示卡: NVIDIA GTX 1060 or Higher"
+    "作業系統: win10",
+    "處理器: Intel Core i5 3470 @ 3.2GHZ (4 个 CPU) / AMD X8 FX-8350 @ 4GHZ",
+    "記憶體: 8 GB 記憶體",
+    "顯示卡: 1060 6gb/Rx 580",
+    "儲存空間: 20 GB 可用空間"
    ],
    "recommended": []
   },
   {
-   "name": "Case Unknown: The Complete Files - The True Crime Files",
-   "id": "5584830",
-   "url": "https://store.steampowered.com/app/5584830/",
-   "released": "2026 年 12 月 3 日",
-   "price": "NT$ 86.00",
+   "name": "重返校園Ⅱ：首富上學",
+   "id": "5469470",
+   "url": "https://store.steampowered.com/app/5469470/",
+   "released": "2026 年 12 月 4 日",
+   "price": "",
    "discount": 0,
    "minimum": [
-    "需要 64 位元的處理器及作業系統",
-    "作業系統: Windows 10 64-bit",
-    "處理器: Dual core 2.0 GHz",
+    "作業系統 *: Windows 7+",
+    "處理器: Dual core from Intel or AMD at 2.8 GHz",
     "記憶體: 4 GB 記憶體",
-    "顯示卡: 支援 Vulkan 1.0 或 DirectX 12 的顯示卡 (GeForce GTX 750 Ti / Radeon R7 260X / Intel UHD 620)",
-    "DirectX: 版本：12",
-    "儲存空間: 3 GB 可用空間",
-    "備註: 最低解析度 1280x720。"
+    "顯示卡: Nvidia 450 GTS / Radeon HD 5750 or better",
+    "DirectX: 版本：10",
+    "儲存空間: 400 MB 可用空間"
    ],
-   "recommended": [
-    "需要 64 位元的處理器及作業系統",
-    "作業系統: Windows 10/11 64 位元",
-    "處理器: Quad core 3.0 GHz",
-    "記憶體: 8 GB 記憶體",
-    "顯示卡: GeForce GTX 1050 / Radeon RX 560 或以上",
-    "DirectX: 版本：12",
-    "儲存空間: 3 GB 可用空間",
-    "備註: 1920x1080 或以上。"
-   ]
+   "recommended": []
   },
   {
-   "name": "Case Unknown: The Complete Files",
-   "id": "5151240",
-   "url": "https://store.steampowered.com/app/5151240/",
-   "released": "2026 年 12 月 3 日",
-   "price": "NT$ 208.00",
-   "discount": 0,
+   "name": "Elya:愛莉雅",
+   "id": "5612110",
+   "url": "https://store.steampowered.com/app/5612110/",
+   "released": "2026 年 12 月 4 日",
+   "price": "NT$ 64.00",
+   "discount": 41,
    "minimum": [
     "需要 64 位元的處理器及作業系統",
-    "作業系統: Windows 10 64bit",
-    "處理器: Core i5-4460 / Ryzen 3 1200",
+    "作業系統: Windows 10 (64-bit)",
+    "處理器: Intel Core i5-6500",
     "記憶體: 8 GB 記憶體",
-    "顯示卡: NVIDIA GeForce GTX 1050 Ti / AMD Radeon RX 560 (4 GB VRAM), DirectX 11 compatible",
-    "DirectX: 版本：11",
-    "網路: 寬頻網際網路連線",
-    "儲存空間: 5 GB 可用空間",
-    "備註: 本作僅限線上雙人合作。無法單人遊玩。"
-   ],
-   "recommended": [
-    "需要 64 位元的處理器及作業系統",
-    "作業系統: Windows 11 64bit",
-    "處理器: Intel Core i5-9600K / AMD Ryzen 5 3600 or equivalent",
-    "記憶體: 16 GB 記憶體",
-    "顯示卡: GeForce GTX 1660 / Radeon RX 5600 XT（VRAM 6GB）",
-    "DirectX: 版本：11",
-    "網路: 寬頻網際網路連線",
-    "儲存空間: 10 GB 可用空間",
-    "備註: 本作僅限線上雙人合作。無法單人遊玩。"
-   ]
-  },
-  {
-   "name": "それゆけ！パンジャンドラム",
-   "id": "5294970",
-   "url": "https://store.steampowered.com/app/5294970/",
-   "released": "2026 年 12 月 3 日",
-   "price": "NT$ 128.00",
-   "discount": 0,
-   "minimum": [
-    "作業系統: Windows 10 64 位",
-    "處理器: Intel Core i5-8400 / AMD Ryzen 5 2600",
-    "記憶體: 8 GB 記憶體",
-    "顯示卡: NVIDIA GeForce GTX 1060 / AMD Radeon RX 580",
-    "DirectX: 版本：11",
-    "儲存空間: 10 GB 可用空間",
-    "音效卡: Windows 相容音效裝置",
-    "VR 支援: 不支援",
-    "備註: 建議使用固態硬碟，以獲得更流暢的載入體驗。"
-   ],
-   "recommended": [
-    "作業系統: Windows 10/11 64 位",
-    "處理器: Intel Core i7-9700 / AMD Ryzen 5 5600",
-    "記憶體: 16 GB 記憶體",
-    "顯示卡: NVIDIA GeForce GTX 3060",
-    "DirectX: 版本：11",
-    "儲存空間: 20 GB 可用空間",
-    "音效卡: Windows 相容音效裝置",
-    "VR 支援: 不支援",
-    "備註: 建議使用固態硬碟，以獲得更流暢的載入體驗。"
-   ]
-  },
-  {
-   "name": "HoloCozy - 0th Generation Pack",
-   "id": "5376150",
-   "url": "https://store.steampowered.com/app/5376150/",
-   "released": "2026 年 12 月 3 日",
-   "price": "NT$ 62.00",
-   "discount": 10,
-   "minimum": [
-    "需要 64 位元的處理器及作業系統",
-    "作業系統: Windows 11 64位",
-    "處理器: Intel Core i5-12400 / AMD Ryzen 5 5600",
-    "記憶體: 16 GB 記憶體",
-    "顯示卡: NVIDIA GeForce GTX 1050 Ti（4GB）/ AMD Radeon RX 560（4GB）/ Intel Iris Xe Graphics（96EU，共用記憶體）",
-    "儲存空間: 5 GB 可用空間",
-    "備註: 最低配備適用於1280×720解析度及「核顯流暢」畫質預設。內建顯示晶片參考機型為Intel Core i7-1365U搭配Iris Xe 96EU。建議使用SSD；內建顯示晶片建議使用雙通道記憶體。筆記型電腦請連接電源，並使用最新相容顯示驅動程式。更高解析度與畫質需要更強硬體。"
+    "顯示卡: NVIDIA GeForce GTX 1050 (2 GB VRAM)",
+    "儲存空間: 2 GB 可用空間",
+    "備註: Estimated minimum requirements; not yet verified on this hardware."
    ],
    "recommended": [
     "需要 64 位元的處理器及作業系統"
    ]
   },
   {
-   "name": "基因躍動：小怪運動會",
-   "id": "5472360",
-   "url": "https://store.steampowered.com/app/5472360/",
-   "released": "2026 年 12 月 3 日",
-   "price": "NT$ 258.00",
-   "discount": 0,
-   "minimum": [
-    "需要 64 位元的處理器及作業系統",
-    "作業系統: Windows 10 22H2 (64 位元)",
-    "處理器: Intel Core i5-8400 / AMD Ryzen 5 2600",
-    "記憶體: 16 GB 記憶體",
-    "顯示卡: NVIDIA GeForce RTX 2060 SUPER (8 GB) / AMD Radeon RX 6600 (8 GB)",
-    "DirectX: 版本：12",
-    "儲存空間: 10 GB 可用空間",
-    "備註: 需要 64 位元處理器及作業系統。建議使用 SSD。"
-   ],
-   "recommended": [
-    "需要 64 位元的處理器及作業系統",
-    "作業系統: Windows 11 (64 位元)",
-    "處理器: Intel Core i5-12400 / AMD Ryzen 5 5600",
-    "記憶體: 32 GB 記憶體",
-    "顯示卡: NVIDIA GeForce RTX 3060 (12 GB) / AMD Radeon RX 6700 XT (12 GB)",
-    "DirectX: 版本：12",
-    "儲存空間: 10 GB 可用空間",
-    "備註: 需要 64 位元處理器及作業系統。建議使用 SSD。"
-   ]
-  },
-  {
-   "name": "太空超市大整理",
-   "id": "5379500",
-   "url": "https://store.steampowered.com/app/5379500/",
-   "released": "2026 年 12 月 3 日",
+   "name": "Fish on the Floor",
+   "id": "4931020",
+   "url": "https://store.steampowered.com/app/4931020/",
+   "released": "2026 年 12 月 4 日",
    "price": "NT$ 77.00",
    "discount": 10,
    "minimum": [
     "需要 64 位元的處理器及作業系統",
     "作業系統: Windows 10 64-bit",
-    "處理器: Intel Core i5-8400 / AMD Ryzen 5 2600 or equivalent",
-    "記憶體: 8 GB 記憶體",
-    "顯示卡: NVIDIA GeForce GTX 1650 (4GB VRAM) or equivalent, DirectX 12 compatible",
-    "DirectX: 版本：12",
+    "處理器: Intel Core i3-2100 / AMD FX-6300",
+    "記憶體: 2 GB 記憶體",
+    "顯示卡: Intel HD Graphics 4000 / NVIDIA GeForce GT 710 / AMD Radeon HD 6450",
     "網路: 寬頻網際網路連線",
-    "儲存空間: 5 GB 可用空間",
-    "音效卡: Any Windows-compatible audio device",
-    "備註: A microphone is optional (voice chat is available in private rooms only)."
+    "儲存空間: 1 GB 可用空間"
+   ],
+   "recommended": [
+    "需要 64 位元的處理器及作業系統",
+    "作業系統: Windows 10 / 11 64-bit",
+    "處理器: Intel Core i5-6400",
+    "記憶體: 4 GB 記憶體",
+    "顯示卡: NVIDIA GeForce GTX 1060",
+    "網路: 寬頻網際網路連線",
+    "儲存空間: 2 GB 可用空間"
+   ]
+  },
+  {
+   "name": "四圣传奇之沙城风云",
+   "id": "5568800",
+   "url": "https://store.steampowered.com/app/5568800/",
+   "released": "2026 年 12 月 4 日",
+   "price": "",
+   "discount": 0,
+   "minimum": [
+    "需要 64 位元的處理器及作業系統",
+    "作業系統: Windows 10 64-bit",
+    "處理器: AMD Ryzen Z1 Extreme",
+    "記憶體: 2 GB 記憶體",
+    "顯示卡: AMD Radeon Graphics (RDNA 3, 12 CUs)",
+    "DirectX: 版本：10",
+    "儲存空間: 3 GB 可用空間"
    ],
    "recommended": [
     "需要 64 位元的處理器及作業系統",
     "作業系統: Windows 11 64-bit",
-    "處理器: Intel Core i7-9700 / AMD Ryzen 7 2700X or equivalent",
-    "記憶體: 16 GB 記憶體",
-    "顯示卡: NVIDIA GeForce RTX 2060 SUPER (8GB VRAM) or equivalent, DirectX 12 compatible",
-    "DirectX: 版本：12",
-    "網路: 寬頻網際網路連線",
-    "儲存空間: 5 GB 可用空間",
-    "音效卡: Any Windows-compatible audio device",
-    "備註: A microphone is optional (voice chat is available in private rooms only)."
+    "處理器: intel i7",
+    "記憶體: 8 MB 記憶體",
+    "顯示卡: GTX1060",
+    "儲存空間: 3 GB 可用空間"
    ]
   },
   {
-   "name": "撞球貓",
-   "id": "4427280",
-   "url": "https://store.steampowered.com/app/4427280/",
-   "released": "2026 年 12 月 3 日",
-   "price": "NT$ 64.00",
-   "discount": 41,
+   "name": "FayFeather",
+   "id": "4071450",
+   "url": "https://store.steampowered.com/app/4071450/",
+   "released": "2026 年 12 月 4 日",
+   "price": "NT$ 23.00",
+   "discount": 18,
    "minimum": [
     "需要 64 位元的處理器及作業系統",
-    "作業系統: Requires a 64-bit processor and operating system",
-    "處理器: Requires a 64-bit processor",
-    "記憶體: 8 GB 記憶體"
+    "作業系統 *: Windows® 7/8/8.1/10",
+    "處理器: Intel Core2 Duo or better",
+    "記憶體: 4 GB 記憶體",
+    "顯示卡: DirectX 9/OpenGL 4.1 capable GPU",
+    "儲存空間: 2 GB 可用空間"
    ],
    "recommended": [
     "需要 64 位元的處理器及作業系統"
    ]
   },
   {
-   "name": "余影",
-   "id": "5093800",
-   "url": "https://store.steampowered.com/app/5093800/",
-   "released": "2026 年 12 月 3 日",
-   "price": "NT$ 142.00",
+   "name": "Pink Light",
+   "id": "3668120",
+   "url": "https://store.steampowered.com/app/3668120/",
+   "released": "2026 年 12 月 4 日",
+   "price": "NT$ 182.00",
+   "discount": 20,
+   "minimum": [
+    "需要 64 位元的處理器及作業系統"
+   ],
+   "recommended": [
+    "需要 64 位元的處理器及作業系統"
+   ]
+  },
+  {
+   "name": "Puzzle Duel: Animal Gem Battle",
+   "id": "5711340",
+   "url": "https://store.steampowered.com/app/5711340/",
+   "released": "2026 年 12 月 4 日",
+   "price": "NT$ 75.00",
+   "discount": 31,
+   "minimum": [
+    "儲存空間: 70 MB 可用空間"
+   ],
+   "recommended": []
+  },
+  {
+   "name": "Krampus",
+   "id": "5617680",
+   "url": "https://store.steampowered.com/app/5617680/",
+   "released": "2026 年 12 月 4 日",
+   "price": "NT$ 97.00",
    "discount": 10,
    "minimum": [
-    "需要 64 位元的處理器及作業系統",
     "作業系統: Windows 10 (64-bit)",
-    "處理器: Intel Core i3 or equivalent AMD",
-    "記憶體: 4 GB 記憶體",
-    "顯示卡: DirectX 11 compatible integrated graphics",
-    "儲存空間: 200 MB 可用空間"
+    "處理器: Intel Core i5-6500 / AMD Ryzen 3 1200",
+    "記憶體: 8 GB 記憶體",
+    "顯示卡: NVIDIA GeForce GTX 1060 (6GB) / AMD Radeon RX 580 (8GB)",
+    "DirectX: 版本：11",
+    "儲存空間: 5 GB 可用空間"
    ],
    "recommended": [
-    "需要 64 位元的處理器及作業系統"
+    "作業系統: Windows 10 / 11 (64-bit)",
+    "處理器: Intel Core i5-10400 / AMD Ryzen 5 3600",
+    "記憶體: 8 GB 記憶體",
+    "顯示卡: NVIDIA GeForce RTX 2060 / AMD Radeon RX 5600 XT",
+    "DirectX: 版本：11",
+    "儲存空間: 5 GB 可用空間"
+   ]
+  },
+  {
+   "name": "V!be Bunny",
+   "id": "5431130",
+   "url": "https://store.steampowered.com/app/5431130/",
+   "released": "2026 年 12 月 4 日",
+   "price": "NT$ 308.00",
+   "discount": 0,
+   "minimum": [
+    "作業系統 *: Windows 7, 8, 10",
+    "處理器: 2.3 GHz Dual Core",
+    "記憶體: 2 GB 記憶體",
+    "顯示卡: Videocard with at least 512MB",
+    "儲存空間: 250 MB 可用空間"
+   ],
+   "recommended": [
+    "作業系統: Windows 10",
+    "處理器: 2.3 GHz Dual Core",
+    "記憶體: 2 GB 記憶體",
+    "顯示卡: Videocard with at least 512MB",
+    "儲存空間: 250 MB 可用空間"
    ]
   }
  ]
